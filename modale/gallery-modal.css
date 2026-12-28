@@ -1,0 +1,1039 @@
+/* Gallery Modal Styles */
+.gallery-modal {
+    display: none;
+    position: fixed;
+    z-index: 10000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    opacity: 0;
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.gallery-modal.show {
+    display: flex;
+    opacity: 1;
+    align-items: center;
+    justify-content: center;
+    padding: 2vh 2vw;
+}
+
+.modal-content {
+    position: relative;
+    background-color: rgba(26, 26, 26, 0.95);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    margin: 1% auto;
+    padding: 0;
+    border: 2px solid var(--color-primary, #edd2ad);
+    width: 90%;
+    max-width: 1200px;
+    max-height: 95vh;
+    overflow-y: auto;
+    box-shadow: 0 0 40px rgba(237, 210, 173, 0.3), 0 20px 80px rgba(0, 0, 0, 0.8);
+    transform: scale(0.7);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    display: flex;
+    flex-direction: column;
+}
+
+.gallery-modal.show .modal-content {
+    transform: scale(1);
+}
+
+.modal-header {
+    padding: 25px 35px 20px 35px;
+    background: rgba(0, 0, 0, 0.8);
+    border-bottom: 1px solid rgba(237, 210, 173, 0.3);
+    color: var(--color-primary, #edd2ad);
+    position: relative;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    flex-shrink: 0;
+}
+
+.modal-title {
+    margin: 0;
+    font-size: 2.4rem;
+    font-weight: 700;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+.close-btn {
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    color: var(--color-primary, #edd2ad);
+    font-size: 35px;
+    font-weight: bold;
+    cursor: pointer;
+    background: rgba(0, 0, 0, 0.6);
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(237, 210, 173, 0.3);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    line-height: 1;
+}
+
+.close-btn:hover {
+    background: rgba(237, 210, 173, 0.2);
+    transform: scale(1.1);
+    box-shadow: 0 0 15px rgba(237, 210, 173, 0.4);
+}
+
+
+
+.modal-body {
+    padding: 0;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+}
+
+.gallery-container {
+    position: relative;
+    width: 100%;
+    height: 45vh;
+    min-height: 320px;
+    overflow: hidden;
+    background: rgba(0, 0, 0, 0.9);
+    flex-shrink: 0;
+    order: 1;
+}
+
+.gallery-main-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background-color: rgba(41, 41, 41, 0.9);
+    transition: opacity 0.3s ease;
+}
+
+.gallery-main-video {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background-color: rgba(41, 41, 41, 0.9);
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.gallery-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.8);
+    color: var(--color-primary, #edd2ad);
+    border: 1px solid rgba(237, 210, 173, 0.3);
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+    cursor: pointer;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.gallery-nav:hover {
+    background: rgba(237, 210, 173, 0.2);
+    transform: translateY(-50%) scale(1.1);
+    box-shadow: 0 0 15px rgba(237, 210, 173, 0.5);
+}
+
+.gallery-nav.prev {
+    left: 20px;
+}
+
+.gallery-nav.next {
+    right: 20px;
+}
+
+.gallery-thumbnails {
+    padding: 15px 20px;
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-top: 1px solid rgba(237, 210, 173, 0.2);
+    flex-shrink: 0;
+    order: 2;
+}
+
+.thumbnail {
+    flex-shrink: 0;
+    width: 80px;
+    height: 60px;
+    object-fit: cover;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 1px solid rgba(237, 210, 173, 0.3);
+    filter: brightness(0.8);
+}
+
+.thumbnail:hover {
+    transform: scale(1.05);
+    border-color: var(--color-primary, #edd2ad);
+    filter: brightness(1);
+    box-shadow: 0 0 10px rgba(237, 210, 173, 0.4);
+}
+
+.thumbnail.active {
+    border-color: var(--color-primary, #edd2ad);
+    filter: brightness(1);
+    box-shadow: 0 0 15px rgba(237, 210, 173, 0.6);
+}
+
+.thumbnail-wrapper {
+    position: relative;
+    display: inline-block;
+    flex-shrink: 0;
+}
+
+.video-play-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    pointer-events: none;
+    z-index: 10;
+}
+
+/* Modal Description Section */
+.modal-description {
+    padding: 18px 30px;
+    background: rgba(0, 0, 0, 0.8);
+    border-top: 1px solid rgba(237, 210, 173, 0.3);
+    color: var(--color-primary, #edd2ad);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    flex-shrink: 0;
+    min-height: auto;
+    max-height: 300px; /* Maksymalna wysokość dla przewijania */
+    overflow-y: auto;  /* Dodaj przewijanie pionowe */
+    order: 3;
+}
+
+/* Stylowanie paska przewijania */
+.modal-description::-webkit-scrollbar {
+    width: 8px;
+}
+
+.modal-description::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 4px;
+}
+
+.modal-description::-webkit-scrollbar-thumb {
+    background: rgba(237, 210, 173, 0.5);
+    border-radius: 4px;
+}
+
+.modal-description::-webkit-scrollbar-thumb:hover {
+    background: rgba(237, 210, 173, 0.7);
+}
+
+.modal-description p {
+    margin: 0 0 1em 0;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: rgba(237, 210, 173, 0.9);
+}
+
+.modal-description p:last-child {
+    margin-bottom: 0;
+}
+
+/* Styling dla różnych sekcji opisu */
+.modal-description p strong,
+.modal-description p b {
+    color: var(--color-primary, #edd2ad);
+    font-weight: bold;
+}
+
+/* Dynamiczne dostosowanie dla krótkich opisów */
+.modal-description:empty {
+    display: none;
+}
+
+.modal-description p:empty {
+    display: none;
+}
+
+/* Gdy opis jest krótki (mniej niż 50 znaków), zmniejsz padding */
+.modal-description.short-text {
+    padding: 15px 30px;
+}
+
+.modal-description.short-text p {
+    font-size: 0.95rem;
+}
+
+/* Modal Footer for Mobile - zawsze ukryty */
+.modal-footer {
+    display: none;
+}
+
+.modal-subtitle-mobile {
+    display: none;
+}
+
+/* Sekcja opisu została usunięta - opis wyświetla się tylko w overlay */
+
+.gallery-counter {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background: rgba(0, 0, 0, 0.8);
+    color: var(--color-primary, #edd2ad);
+    padding: 8px 15px;
+    font-size: 0.9rem;
+    z-index: 10;
+    border: 1px solid rgba(237, 210, 173, 0.3);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    font-weight: 600;
+}
+
+.gallery-info-btn {
+    display: none;
+}
+
+/* Usunięte style dla ukrytego przycisku info */
+
+/* Usunięte style dla ukrytego przycisku info */
+
+.gallery-image-overlay {
+    display: none;
+}
+
+/* Usunięte style dla ukrytego overlay */
+
+/* Loading spinner - zastąpiony animacją kropek w JS */
+
+/* Loader w fullscreen */
+.gallery-fullscreen .media-loader {
+    position: fixed !important;
+    top: 50% !important;
+    left: 50% !important;
+    transform: translate(-50%, -50%) !important;
+    z-index: 21000 !important; /* Wyższy niż fullscreen */
+}
+
+/* Tablet Mode - full screen for tablets */
+@media (min-width: 769px) and (max-width: 1023px) {
+    .gallery-modal {
+        padding: 0;
+    }
+    
+    .modal-content {
+        width: 100%;
+        height: 100vh;
+        max-height: 100vh;
+        margin: 0;
+        border-radius: 0;
+        overflow-y: auto;
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .modal-description {
+        padding: 25px 30px;
+        max-height: 350px; /* Powiększona sekcja opisu na tabletach */
+    }
+    
+    .modal-description p {
+        font-size: 1.1rem; /* Większa czcionka na tabletach */
+        line-height: 1.7;
+    }
+    
+    .gallery-container {
+        height: 40vh;
+        min-height: 320px;
+    }
+}
+
+/* Desktop optimization */
+@media (min-width: 1024px) {
+    .modal-content {
+        width: 85%;
+        max-width: 1100px;
+        max-height: 90vh;
+        margin: 2vh auto;
+    }
+    
+    .gallery-container {
+        height: 40vh;
+        min-height: 350px;
+    }
+    
+    .modal-header {
+        padding: 20px 30px 15px 30px;
+    }
+    
+    .modal-description {
+        padding: 15px 35px;
+        margin-bottom: 10px;
+    }
+}
+
+/* Large screens */
+@media (min-width: 1400px) {
+    .modal-content {
+        width: 80%;
+        max-width: 1200px;
+        max-height: 85vh;
+    }
+    
+    .gallery-container {
+        height: 45vh;
+        min-height: 380px;
+    }
+    
+    .modal-header {
+        padding: 25px 35px 18px 35px;
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .gallery-modal {
+        align-items: flex-start;
+        padding: 0;
+    }
+    
+    .modal-content {
+        width: 100%;
+        height: 100vh;
+        max-height: 100vh;
+        margin: 0;
+        overflow-y: auto;
+        display: flex;
+        flex-direction: column;
+        border-radius: 0;
+    }
+    
+    .modal-header {
+        padding: 20px 25px 15px 25px;
+        flex-shrink: 0;
+    }
+    
+    .modal-title {
+        font-size: 1.8rem;
+    }
+    
+    .modal-description {
+        padding: 20px 25px;
+        max-height: 400px; /* Powiększona wysokość sekcji opisu na mobile */
+        font-size: 1.1rem; /* Większy rozmiar czcionki */
+    }
+    
+    .modal-description.short-text {
+        padding: 18px 25px;
+    }
+    
+    .modal-description p {
+        font-size: 1.05rem; /* Powiększona czcionka w opisie */
+        line-height: 1.7; /* Większy odstęp między liniami */
+    }
+
+    /* Mniejszy pasek przewijania na mobile */
+    .modal-description::-webkit-scrollbar {
+        width: 6px;
+    }
+
+
+    
+    .gallery-container {
+        height: 35vh;
+        min-height: 280px;
+        flex-shrink: 0;
+    }
+    
+    /* Ukryj przyciski nawigacji na urządzeniach mobilnych */
+    .gallery-nav {
+        display: none !important;
+    }
+    
+    .thumbnail {
+        width: 60px;
+        height: 45px;
+    }
+    
+    .modal-description {
+        padding: 20px;
+    }
+    
+    .gallery-counter {
+        bottom: 10px;
+        left: 10px;
+        font-size: 0.8rem;
+        padding: 6px 12px;
+    }
+    
+    /* Usunięte style dla ukrytych elementów overlay i info button */
+}
+
+/* Fullscreen Mode */
+.gallery-fullscreen, .fullscreen-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.95);
+    z-index: 20000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    /* Allow natural touch interactions including zoom */
+    touch-action: manipulation; /* Enables pinch-to-zoom and panning */
+}
+
+.gallery-fullscreen.show, .fullscreen-container.show {
+    display: flex;
+    opacity: 1;
+}
+
+.gallery-fullscreen #fullscreen-image,
+.fullscreen-container .fullscreen-image {
+    max-width: 95vw;
+    max-height: 95vh;
+    object-fit: contain;
+    cursor: default;
+    transition: opacity 0.3s ease;
+}
+
+.gallery-fullscreen #fullscreen-video,
+.fullscreen-container .fullscreen-video {
+    max-width: 95vw;
+    max-height: 95vh;
+    object-fit: contain;
+    cursor: default;
+    transition: opacity 0.3s ease;
+}
+
+/* Przyciski nawigacyjne w fullscreen */
+.fullscreen-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 60px;
+    height: 60px;
+    background: rgba(0, 0, 0, 0.7);
+    border: 2px solid rgba(237, 210, 173, 0.8);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    opacity: 0;
+    visibility: hidden;
+    z-index: 20001;
+    user-select: none;
+}
+
+.fullscreen-nav span {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.fullscreen-nav.prev {
+    left: 30px;
+}
+
+.fullscreen-nav.next {
+    right: 30px;
+}
+
+.fullscreen-nav:hover {
+    background: rgba(0, 0, 0, 0.9);
+    border-color: var(--color-primary, #edd2ad);
+    transform: translateY(-50%) scale(1.1);
+}
+
+/* Pokaż przyciski po najechaniu na fullscreen lub na desktop zawsze */
+@media (min-width: 769px) {
+    .gallery-fullscreen:hover .fullscreen-nav,
+    .gallery-fullscreen .fullscreen-nav.always-visible {
+        opacity: 1;
+        visibility: visible;
+    }
+    
+    /* Na desktop animacja fade-in z opóźnieniem */
+    .gallery-fullscreen.show .fullscreen-nav {
+        animation: fadeInNav 0.5s ease-in-out 0.5s forwards;
+    }
+}
+
+@keyframes fadeInNav {
+    from {
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-50%) scale(0.8);
+    }
+    to {
+        opacity: 0.7;
+        visibility: visible;
+        transform: translateY(-50%) scale(1);
+    }
+}
+
+/* Na mobile/tablet pokaż przyciski zawsze */
+@media (max-width: 768px) {
+    .fullscreen-nav {
+        opacity: 0.8;
+        visibility: visible;
+        width: 50px;
+        height: 50px;
+    }
+    
+    .fullscreen-nav span {
+        font-size: 20px;
+    }
+    
+    .fullscreen-nav.prev {
+        left: 15px;
+    }
+    
+    .fullscreen-nav.next {
+        right: 15px;
+    }
+}
+
+/* Draggable thumbnails */
+.gallery-thumbnails {
+    padding: 20px;
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-top: 1px solid rgba(237, 210, 173, 0.2);
+    cursor: default;
+    user-select: none;
+    scroll-behavior: smooth;
+    scrollbar-width: thin;
+    scrollbar-color:rgba(0, 0, 0, 0.9) #f8f8f8;
+}
+
+.gallery-thumbnails::-webkit-scrollbar {
+    height: 6px;
+}
+
+.gallery-thumbnails::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.3);
+}
+
+.gallery-thumbnails::-webkit-scrollbar-thumb {
+    background: rgba(237, 210, 173, 0.6);
+    border: 1px solid rgba(237, 210, 173, 0.3);
+}
+
+.gallery-thumbnails::-webkit-scrollbar-thumb:hover {
+    background: rgba(237, 210, 173, 0.8);
+}
+
+.gallery-thumbnails:active {
+    cursor: grabbing;
+}
+
+.gallery-thumbnails.dragging {
+    cursor: grabbing;
+    scroll-behavior: auto;
+}
+
+.gallery-thumbnails.dragging .thumbnail {
+    pointer-events: none;
+}
+
+.gallery-main-image {
+    cursor: zoom-in;
+}
+
+@media (max-width: 480px) {
+    .gallery-counter {
+        bottom: 10px;
+        left: 10px;
+        right: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .gallery-modal.show {
+        padding: 0;
+        justify-content: flex-start;
+        align-items: stretch;
+    }
+    
+    .modal-content {
+        width: 100%;
+        height: 100vh;
+        max-height: 100vh;
+        border-radius: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+    
+    .modal-header {
+        padding: 15px 20px 12px 20px;
+    }
+    
+    .modal-title {
+        font-size: 1.5rem;
+    }
+    
+    .modal-description {
+        padding: 18px 20px;
+        max-height: 350px; /* Powiększona wysokość sekcji opisu na małych ekranach */
+    }
+    
+    .modal-description.short-text {
+        padding: 15px 20px;
+    }
+    
+    .modal-description p {
+        font-size: 1rem; /* Powiększona czcionka */
+        line-height: 1.6; /* Większy odstęp między liniami */
+    }
+
+    /* Jeszcze mniejszy pasek przewijania */
+    .modal-description::-webkit-scrollbar {
+        width: 4px;
+    }
+    
+
+    
+    .gallery-container {
+        height: 30vh;
+        min-height: 220px;
+    }
+    
+    .gallery-thumbnails {
+        padding: 15px;
+        gap: 8px;
+        flex-shrink: 0;
+    }
+    
+    .thumbnail {
+        width: 50px;
+        height: 38px;
+    }
+}
+
+/* Extra small devices (bardzo małe telefony) */
+@media (max-width: 360px) {
+    .gallery-modal.show {
+        padding: 0;
+        justify-content: flex-start;
+        align-items: stretch;
+    }
+    
+    .modal-content {
+        width: 100%;
+        height: 100vh;
+        max-height: 100vh;
+        border-radius: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+    
+    .modal-header {
+        padding: 12px 15px 10px 15px;
+    }
+    
+    .modal-title {
+        font-size: 1.3rem;
+    }
+    
+    .modal-description {
+        padding: 15px 15px;
+        max-height: 300px; /* Powiększona wysokość sekcji opisu */
+    }
+    
+    .modal-description.short-text {
+        padding: 12px 15px;
+    }
+    
+    .modal-description p {
+        font-size: 0.95rem; /* Powiększona czcionka */
+        line-height: 1.5; /* Lepszy odstęp między liniami */
+    }
+    
+
+    
+    .gallery-container {
+        height: 28vh;
+        min-height: 180px;
+    }
+    
+    .gallery-thumbnails {
+        padding: 10px 12px;
+        gap: 6px;
+    }
+    
+    .thumbnail {
+        width: 45px;
+        height: 34px;
+    }
+}
+
+/* Extra small devices - bardzo małe telefony */
+@media (max-width: 320px) {
+    .gallery-modal.show {
+        padding: 0;
+        justify-content: flex-start;
+        align-items: stretch;
+    }
+    
+    .modal-content {
+        width: 100%;
+        height: 100vh;
+        max-height: 100vh;
+        border-radius: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+    
+    .modal-header {
+        padding: 10px 12px 8px 12px;
+    }
+    
+    .modal-title {
+        font-size: 1.1rem;
+    }
+    
+    .gallery-container {
+        height: 25vh;
+        min-height: 160px;
+    }
+    
+    .modal-description {
+        padding: 12px 12px;
+        max-height: 280px; /* Powiększona wysokość sekcji opisu dla bardzo małych ekranów */
+    }
+    
+    .modal-description p {
+        font-size: 0.9rem; /* Powiększona czcionka */
+        line-height: 1.4; /* Lepszy odstęp między liniami */
+    }
+
+    /* Minimalny pasek przewijania */
+    .modal-description::-webkit-scrollbar {
+        width: 3px;
+    }
+    
+    .gallery-thumbnails {
+        padding: 8px 12px;
+        gap: 4px;
+    }
+    
+    .thumbnail {
+        width: 40px;
+        height: 30px;
+    }
+}
+
+/* Touch/Swipe Styles for Mobile */
+@media (max-width: 768px) {
+    .fullscreen-modal {
+        /* Zapewnia że touch events będą działać na całej powierzchni */
+        touch-action: pan-y; /* Zezwala na scroll pionowy, ale blokuje poziomy */
+        -webkit-touch-callout: none; /* Wyłącza menu kontekstowe na iOS */
+        -webkit-user-select: none; /* Zapobiega selekcji tekstu */
+        -moz-user-select: none;
+        -ms-user-select: none;
+        user-select: none;
+    }
+    
+    .fullscreen-modal #fullscreen-image,
+    .fullscreen-modal #fullscreen-video {
+        /* Zapobiega przeciąganiu obrazu */
+        -webkit-user-drag: none;
+        -khtml-user-drag: none;
+        -moz-user-drag: none;
+        -o-user-drag: none;
+        user-drag: none;
+        pointer-events: none; /* Wyłącza inne interakcje z obrazem */
+    }
+    
+    /* Ukryj przyciski nawigacji na małych ekranach - używamy swipe */
+    .fullscreen-nav-prev,
+    .fullscreen-nav-next {
+        opacity: 0.3;
+        pointer-events: none;
+    }
+    
+    /* Pokaż wskazówkę swipe na początku */
+    .fullscreen-modal::after {
+        content: "← Swipe →";
+        position: absolute;
+        bottom: 20px;
+        left: 50%;
+        transform: translateX(-50%);
+        color: rgba(255, 255, 255, 0.6);
+        font-size: 14px;
+        animation: swipeHint 3s ease-out;
+        pointer-events: none;
+    }
+}
+
+@keyframes swipeHint {
+    0% {
+        opacity: 1;
+    }
+    70% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+    }
+}
+
+/* Tablet styles */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .fullscreen-modal {
+        touch-action: pan-y;
+    }
+    
+    .fullscreen-modal #fullscreen-image,
+    .fullscreen-modal #fullscreen-video {
+        -webkit-user-drag: none;
+        user-drag: none;
+    }
+    
+    /* Na tabletach pokazuj przyciski, ale z mniejszą opacity */
+    .fullscreen-nav-prev,
+    .fullscreen-nav-next {
+        opacity: 0.6;
+    }
+    
+    .fullscreen-nav-prev:hover,
+    .fullscreen-nav-next:hover {
+        opacity: 1;
+    }
+}
+/* ===== Elementy tworzone przez gallery-modal.js (wcześniej style wstrzykiwane w kodzie) ===== */
+.gallery-container .media-loader {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+    animation: fadeInDots 0.3s ease-out;
+}
+.spinner-dots { display: flex; gap: 10px; align-items: center; justify-content: center; }
+.spinner-dots div {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.9);
+    animation: spinner-pulse 1.0s ease-in-out infinite both;
+}
+.spinner-dots .dot1 { animation-delay: -0.2s; }
+.spinner-dots .dot2 { animation-delay: -0.1s; }
+@keyframes spinner-pulse {
+    0%, 80%, 100% { transform: scale(0.5); opacity: 0.3; }
+    40% { transform: scale(1.2); opacity: 1; }
+}
+@keyframes fadeInDots {
+    from { opacity: 0; transform: translate(-50%, -50%) scale(0.8); }
+    to { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+}
+.gallery-main-image, .gallery-main-video {
+    cursor: zoom-in !important;
+    transition: opacity 0.3s ease, transform 0.2s ease, filter 0.2s ease !important;
+}
+@media (hover: hover) {
+    .gallery-main-image:hover, .gallery-main-video:hover {
+        transform: scale(1.02);
+        filter: brightness(1.05);
+    }
+}
+.video-play-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.7);
+    color: #fff;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    pointer-events: none;
+}
+.video-fullscreen-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: rgba(0, 0, 0, 0.7);
+    color: #fff;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-size: 16px;
+    cursor: pointer;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s;
+}
+.video-fullscreen-btn:hover { background: rgba(0, 0, 0, 0.9); }
+
+/* ===== Pełny ekran — PhotoSwipe 5 w kolorach strony ===== */
+.pswp--zanders { --pswp-bg: #050505; --pswp-icon-color: #edd2ad; --pswp-icon-color-secondary: #1a1a1a; }
+.pswp--zanders .pswp__counter {
+    font-family: 'Cormorant Garamond', serif;
+    color: #edd2ad;
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+.pswp-video {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.pswp-video video { max-width: 100%; max-height: 100%; background: #000; }

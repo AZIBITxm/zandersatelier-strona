@@ -1,0 +1,252 @@
+/* Konsultant AI Zanders Atelier — okno czatu (modale/konsultant.js). Prosty biały czat, zwykła czcionka. */
+#za-chat {
+    position: fixed;
+    right: 30px;
+    bottom: 115px;
+    width: 380px;
+    max-width: calc(100vw - 32px);
+    height: 560px;
+    max-height: calc(100vh - 140px);
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 16px;
+    box-shadow: 0 18px 50px rgba(0, 0, 0, 0.25);
+    overflow: hidden;
+    overflow: clip; /* przeglądarka nie może sama przewinąć okna przy fokusie (klawiatura) */
+    z-index: 99999;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    color: #111;
+    opacity: 0;
+    transform: translateY(16px) scale(0.98);
+    pointer-events: none;
+    visibility: hidden;
+    transition: opacity 0.25s ease, transform 0.25s ease, visibility 0s linear 0.25s;
+}
+#za-chat.za-open {
+    opacity: 1;
+    transform: none;
+    pointer-events: auto;
+    visibility: visible;
+    transition: opacity 0.25s ease, transform 0.25s ease;
+}
+#za-chat [hidden] { display: none !important; }
+
+.za-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    background: #fff;
+    border-bottom: 1px solid #e5e5e5;
+    color: #111;
+}
+.za-head img {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    object-fit: cover;
+    background: #f2f2f2;
+    flex: none;
+}
+.za-head-t { flex: 1; min-width: 0; line-height: 1.25; }
+.za-head-t strong { display: block; font-size: 15px; font-weight: 600; }
+.za-head-t span { font-size: 12px; color: #777; }
+.za-icon {
+    flex: none;
+    width: 32px;
+    height: 32px;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: #111;
+    font-size: 17px;
+    line-height: 1;
+    cursor: pointer;
+}
+.za-icon:hover { background: #f2f2f2; }
+
+.za-log {
+    flex: 1;
+    overflow-y: auto;
+    padding: 14px 12px;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    overscroll-behavior: contain;
+}
+.za-msg {
+    max-width: 86%;
+    padding: 9px 12px;
+    border-radius: 16px;
+    font-size: 15px;
+    line-height: 1.45;
+    word-wrap: break-word;
+    overflow-wrap: anywhere;
+}
+.za-model {
+    align-self: flex-start;
+    background: #f1f1f1;
+    color: #111;
+    border-bottom-left-radius: 4px;
+}
+.za-model a { color: #111; text-decoration: underline; }
+.za-user {
+    align-self: flex-end;
+    background: #111;
+    color: #fff;
+    border-bottom-right-radius: 4px;
+}
+.za-typing { color: #777; font-style: italic; }
+.za-ok { font-weight: 600; }
+
+/* przyciski-odpowiedzi pod pytaniem konsultanta (Pomiń / Wyrażam zgodę / Wróć do rozmowy) */
+.za-chips { display: flex; flex-wrap: wrap; gap: 6px; align-self: flex-start; max-width: 92%; }
+.za-chip {
+    padding: 7px 13px;
+    border: 1px solid #ccc;
+    border-radius: 999px;
+    background: #fff;
+    color: #111;
+    font: inherit;
+    font-size: 14px;
+    cursor: pointer;
+}
+.za-chip:hover { background: #f5f5f5; }
+.za-chip-main { background: #111; border-color: #111; color: #fff; }
+.za-chip-main:hover { background: #333; }
+
+/* pole tekstowe w rozmowie (telefon / imię / e-mail) */
+.za-field { display: flex; flex-direction: column; gap: 6px; align-self: stretch; margin: 0 0 2px; }
+.za-field label { display: flex; align-items: center; gap: 8px; }
+.za-field label span { flex: none; min-width: 96px; font-size: 14px; color: #555; }
+.za-field input {
+    flex: 1;
+    min-width: 0;
+    padding: 9px 12px;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    font: inherit;
+    font-size: 16px;
+    color: #111;
+    background: #fff;
+    outline: none;
+}
+.za-field input:focus { border-color: #111; }
+.za-field-err { color: #b3261e; font-size: 13px; }
+.za-field-err:empty { display: none; }
+.za-field-btns { display: flex; flex-wrap: wrap; gap: 6px; }
+
+.za-bottom { border-top: 1px solid #e5e5e5; background: #fff; padding: 8px 10px 10px; }
+.za-contact {
+    width: 100%;
+    margin-bottom: 8px;
+    padding: 7px 10px;
+    border: 1px solid #ccc;
+    border-radius: 999px;
+    background: #fff;
+    color: #111;
+    font: inherit;
+    font-size: 14px;
+    cursor: pointer;
+}
+.za-contact:hover { background: #f5f5f5; }
+.za-input { display: flex; gap: 8px; align-items: flex-end; }
+.za-input textarea {
+    flex: 1;
+    min-width: 0;
+    resize: none;
+    max-height: 120px;
+    padding: 9px 12px;
+    border: 1px solid #ccc;
+    border-radius: 18px;
+    font: inherit;
+    font-size: 16px; /* 16px: telefon nie powiększa strony przy pisaniu */
+    line-height: 1.3;
+    color: #111;
+    background: #fff;
+    outline: none;
+}
+.za-input textarea:focus { border-color: #111; }
+.za-send {
+    flex: none;
+    width: 40px;
+    height: 40px;
+    border: 0;
+    border-radius: 50%;
+    background: #111;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+}
+.za-send:disabled { opacity: 0.4; cursor: default; }
+.za-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+
+/* Telefon: okno na cały ekran, przycisk konsultanta chowa się pod oknem */
+@media (max-width: 768px) {
+    #za-chat {
+        inset: 0;
+        right: 0;
+        bottom: 0;
+        width: 100%;
+        max-width: none;
+        height: 100%;
+        max-height: none;
+        height: 100dvh;
+        border: 0;
+        border-radius: 0;
+    }
+    html.za-chat-on, html.za-chat-on body { overflow: hidden; }
+    html.za-chat-on #custom-ai-button { display: none; }
+}
+
+/* gotowe odpowiedzi nad polem (pytanie o dogodny termin) */
+.za-quick { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+
+/* chmurka przy ikonie konsultanta — z lewej strony kółka, dolna krawędź na połowie wysokości kółka;
+   dzióbek z prawej przy samym dole: dolna linia pozioma (przedłużenie dołu chmurki), górna skośna w dół do czubka */
+.za-teaser {
+  position: fixed; right: 120px; bottom: 68px; z-index: 9998; max-width: 270px;
+  display: flex; align-items: flex-start; gap: 4px;
+  background: #fff; border: 1px solid #B4943C; border-radius: 16px 16px 0 16px; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.18);
+  opacity: 0; transform: translateX(10px) scale(0.94); transform-origin: 100% 100%;
+  transition: opacity 0.4s ease, transform 0.4s cubic-bezier(0.2, 0.7, 0.2, 1);
+  pointer-events: none;
+}
+.za-teaser::before, .za-teaser::after {
+  content: ''; position: absolute; clip-path: polygon(0 0, 100% 100%, 0 100%);
+}
+.za-teaser::before { right: -20px; bottom: -1px; width: 20px; height: 15px; background: #B4943C; }
+.za-teaser::after { right: -18px; bottom: 0; width: 18px; height: 13.5px; background: #fff; }
+.za-teaser.za-teaser-on { opacity: 1; transform: none; pointer-events: auto; }
+.za-teaser-text {
+  flex: 1; padding: 12px 4px 12px 16px; border: 0; background: none; cursor: pointer; text-align: left;
+  font: inherit; font-size: 15px; line-height: 1.35; color: #1A1A1A; border-radius: 16px;
+}
+.za-teaser-text:hover { color: #8a6d2c; }
+.za-teaser-x {
+  flex: 0 0 auto; width: 30px; height: 30px; margin: 5px 5px 0 0; border: 0; border-radius: 50%; background: none; cursor: pointer;
+  font-size: 15px; line-height: 1; color: #dc2626;
+}
+.za-teaser-x:hover { background: #fdecec; }
+html.za-chat-on .za-teaser { display: none; }
+@media (max-width: 768px) {
+  .za-teaser { right: 98px; bottom: 53px; max-width: min(240px, calc(100vw - 110px)); }
+  .za-teaser-text { font-size: 14px; padding: 10px 2px 10px 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .za-teaser { transition: none; }
+}
+
+/* pole „dogodny termin”: podpis nad polem, obok ikonka kalendarza */
+.za-field label.za-when { flex-direction: column; align-items: stretch; gap: 4px; }
+.za-when-row { position: relative; display: flex; gap: 6px; }
+.za-cal {
+  flex: 0 0 auto; width: 44px; border: 1px solid #ccc; border-radius: 12px; background: #fff; color: #8a6d2c;
+  display: flex; align-items: center; justify-content: center; cursor: pointer;
+}
+.za-cal:hover, .za-cal:focus-visible { border-color: #B4943C; background: #fbf5ea; outline: none; }
+.za-field input.za-date { position: absolute; flex: none; min-width: 0; right: 0; bottom: 0; width: 44px; height: 1px; opacity: 0; border: 0; padding: 0; pointer-events: none; }
