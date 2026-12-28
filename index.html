@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zanders Atelier</title>
+    <meta name="description" content="Zanders Atelier — projektowanie wnętrz i meble na wymiar. Wybierz język: polski / Deutsch.">
+    <link rel="canonical" href="https://zandersatelier.com/">
+    <link rel="alternate" hreflang="pl" href="https://zandersatelier.com/index-pl.html">
+    <link rel="alternate" hreflang="de" href="https://zandersatelier.com/index-de.html">
+    <link rel="alternate" hreflang="en" href="https://zandersatelier.com/index-en.html">
+    <link rel="alternate" hreflang="x-default" href="https://zandersatelier.com/">
+    <link rel="icon" href="favicon.ico" sizes="48x48">
+    <link rel="icon" href="logo/web/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta name="theme-color" content="#1A1A1A">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Zanders Atelier">
+    <meta property="og:title" content="Zanders Atelier">
+    <meta property="og:description" content="Projektowanie wnętrz i meble na wymiar · Innenarchitektur und Möbel nach Maß">
+    <meta property="og:url" content="https://zandersatelier.com/">
+    <meta property="og:image" content="https://zandersatelier.com/tlo/web/og-1200x630.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        * { 
+            margin: 0; 
+            padding: 0; 
+            box-sizing: border-box; 
+        }
+        
+        body {
+            font-family: 'Cormorant Garamond', serif;
+            background: linear-gradient(135deg, #1a1a1a, #2d2d2d, #1a1a1a);
+            height: 100vh; 
+            display: flex; 
+            flex-direction: column;
+            justify-content: center; 
+            align-items: center;
+            color: white; 
+            overflow: hidden;
+        }
+        
+        .container { 
+            text-align: center; 
+            max-width: 600px; 
+            padding: 40px; 
+        }
+        
+        .logo { 
+            width: 170px; 
+            height: auto; 
+            margin-bottom: 30px; 
+            opacity: 0;
+            animation: fadeIn 0.5s ease-out 0.09s forwards; 
+            cursor: pointer; 
+        }
+        
+        .logo:hover { 
+            transform: scale(1.05); 
+        }
+        
+        .brand { 
+            font-size: 3.2rem; 
+            cursor: pointer; 
+            font-weight: 700; 
+            color: #d4af37;
+            margin-bottom: 10px; 
+            opacity: 0; 
+            animation: fadeIn 0.5s ease-out 0.18s forwards; 
+        }
+
+        .brand-napis { 
+            display: block; 
+            width: 420px; 
+            max-width: 85vw; 
+            height: auto; 
+            margin: 0 auto 14px; 
+        }
+        
+        .subtitle { 
+            font-size: 1.2rem; 
+            color: #ccc; 
+            margin-bottom: 40px;
+            opacity: 0; 
+            animation: fadeIn 0.5s ease-out 0.27s forwards; 
+        }
+        
+        .welcome { 
+            font-size: 3rem; 
+            font-weight: 700; 
+            margin-bottom: 30px;
+            opacity: 0; 
+            animation: fadeIn 0.5s ease-out 0.36s forwards;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5); 
+        }
+        
+        .loader { 
+            position: relative; 
+            width: 80px; 
+            height: 80px; 
+            margin: 40px auto;
+            opacity: 0; 
+            animation: fadeIn 0.5s ease-out 0.45s forwards; 
+        }
+        
+        .ring { 
+            position: absolute; 
+            border: 4px solid rgba(212,175,55,0.1);
+            border-top: 4px solid #d4af37; 
+            border-radius: 50%; 
+            width: 80px; 
+            height: 80px;
+            animation: spin 1.5s linear infinite; 
+        }
+        
+        .inner { 
+            position: absolute; 
+            top: 20px; 
+            left: 20px;
+            border: 3px solid rgba(255,255,255,0.1); 
+            border-top: 3px solid white;
+            border-radius: 50%; 
+            width: 40px; 
+            height: 40px;
+            animation: spin 1s linear infinite reverse; 
+        }
+        
+        .info { 
+            font-size: 1rem; 
+            color: #999; 
+            margin-top: 30px;
+            opacity: 0; 
+            animation: fadeIn 0.5s ease-out 0.54s forwards; 
+        }
+        
+        .progress { 
+            width: 300px; 
+            height: 4px; 
+            background: rgba(255,255,255,0.1);
+            border-radius: 2px; 
+            margin: 30px auto; 
+            overflow: hidden;
+            opacity: 0; 
+            animation: fadeIn 0.5s ease-out 0.63s forwards; 
+        }
+        
+        .fill { 
+            height: 100%; 
+            background: linear-gradient(90deg, #d4af37, #f4e28c, #d4af37);
+            border-radius: 2px; 
+            width: 0%; 
+            animation: progress 1.6s ease-in-out 0.6s forwards; 
+        }
+        
+        .hint { 
+            position: absolute; 
+            bottom: 30px; 
+            left: 50%; 
+            transform: translateX(-50%);
+            font-size: 0.9rem; 
+            color: #666; 
+            opacity: 0; 
+            animation: fadeIn 0.5s ease-out 0.9s forwards; 
+        }
+        
+        .flags {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            display: flex;
+            gap: 15px;
+            opacity: 0;
+            animation: fadeIn 0.5s ease-out 0.81s forwards;
+        }
+        
+        .flag {
+            width: 40px;
+            height: 30px;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+            border: 2px solid rgba(255,255,255,0.2);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .flag:hover {
+            transform: scale(1.1);
+            box-shadow: 0 4px 16px rgba(212,175,55,0.4);
+        }
+        
+        .flag.detected {
+            width: 60px;
+            height: 45px;
+            border: 3px solid #d4af37;
+            box-shadow: 0 4px 20px rgba(212,175,55,0.6);
+            animation: pulse 2s infinite;
+        }
+        
+        .flag-pl {
+            background: linear-gradient(to bottom, #fff 50%, #dc143c 50%);
+        }
+        
+        .flag-de {
+            background: linear-gradient(to bottom, #000 33.33%, #dd0000 33.33%, #dd0000 66.66%, #ffce00 66.66%);
+        }
+        
+        .flag-en {
+            background: #012169 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 30'%3E%3CclipPath id='t'%3E%3Cpath d='M30,15h30v15zv15h-30zh-30v-15zv-15h30z'/%3E%3C/clipPath%3E%3Cpath d='M0,0v30h60v-30z' fill='%23012169'/%3E%3Cpath d='M0,0 60,30M60,0 0,30' stroke='%23fff' stroke-width='6'/%3E%3Cpath d='M0,0 60,30M60,0 0,30' clip-path='url(%23t)' stroke='%23C8102E' stroke-width='4'/%3E%3Cpath d='M30,0v30M0,15h60' stroke='%23fff' stroke-width='10'/%3E%3Cpath d='M30,0v30M0,15h60' stroke='%23C8102E' stroke-width='6'/%3E%3C/svg%3E") center / cover no-repeat;
+        }
+        
+        .flag-text {
+            position: absolute;
+            bottom: -25px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 0.7rem;
+            color: #ccc;
+            font-weight: 600;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.7);
+            transition: all 0.3s ease;
+        }
+        
+        .flag:hover .flag-text {
+            color: #d4af37;
+        }
+        
+        .flag.detected .flag-text {
+            color: #d4af37;
+            font-size: 0.8rem;
+            bottom: -30px;
+        }
+        
+        @keyframes fadeIn { 
+            from { 
+                opacity: 0; 
+                transform: translateY(30px); 
+            }
+            to { 
+                opacity: 1; 
+                transform: translateY(0); 
+            } 
+        }
+        
+        @keyframes spin { 
+            0% { transform: rotate(0deg); } 
+            100% { transform: rotate(360deg); } 
+        }
+        
+        @keyframes progress { 
+            0% { width: 0%; } 
+            30% { width: 40%; } 
+            60% { width: 75%; } 
+            100% { width: 100%; } 
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        
+        @media (max-width: 768px) {
+            .container { 
+                padding: 20px; 
+            } 
+            .brand { 
+                font-size: 2.5rem; 
+            }
+            .welcome { 
+                font-size: 2.2rem; 
+            } 
+            .progress { 
+                width: 250px; 
+            }
+            .hint { 
+                bottom: 20px; 
+                font-size: 0.8rem; 
+            }
+            .flags {
+                top: 20px;
+                right: 20px;
+                gap: 10px;
+            }
+            .flag {
+                width: 35px;
+                height: 25px;
+            }
+            .flag.detected {
+                width: 50px;
+                height: 35px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="logo/web/zanders-logo-600.webp" width="600" height="600" alt="Zanders Atelier" class="logo" id="logo">
+        <img src="logo/web/zanders-napis-800.webp" srcset="logo/web/zanders-napis-400.webp 400w, logo/web/zanders-napis-800.webp 800w, logo/web/zanders-napis-1200.webp 1200w" sizes="(max-width: 480px) 85vw, 420px" width="800" height="126" alt="Zanders Atelier — pracownia meblarska" class="brand brand-napis">
+        <div class="welcome" id="welcome">WITAMY</div>
+        <div class="loader">
+            <div class="ring"></div>
+            <div class="inner"></div>
+        </div>
+        <div class="progress">
+            <div class="fill"></div>
+        </div>
+        <div class="info" id="info">Wykrywanie języka przeglądarki...</div>
+    </div>
+    <div class="hint">Naciśnij ESC lub kliknij, aby pominąć</div>
+    
+    <div class="flags">
+        <div class="flag flag-pl" data-lang="pl" title="Polski">
+            <div class="flag-text">PL</div>
+        </div>
+        <div class="flag flag-de" data-lang="de" title="Deutsch">
+            <div class="flag-text">DE</div>
+        </div>
+        <div class="flag flag-en" data-lang="en" title="English">
+            <div class="flag-text">EN</div>
+        </div>
+    </div>
+
+    <script>
+        const lang = {
+            pl: { 
+                welcome: "WITAMY", 
+                detecting: "Wykrywanie języka przeglądarki...", 
+                loading: "Ładowanie strony polskiej...", 
+                redirecting: "Przekierowanie...",
+                hint: "Naciśnij ESC lub kliknij, aby pominąć" 
+            },
+            de: { 
+                welcome: "WILLKOMMEN", 
+                detecting: "Browsersprache wird erkannt...",
+                loading: "Deutsche Seite wird geladen...", 
+                redirecting: "Weiterleitung...",
+                hint: "Drücken Sie ESC oder klicken Sie, um zu überspringen" 
+            },
+            en: { 
+                welcome: "WELCOME", 
+                detecting: "Detecting browser language...",
+                loading: "Loading English page...", 
+                redirecting: "Redirecting...",
+                hint: "Press ESC or click to skip" 
+            }
+        };
+        
+        let detected = 'pl';
+        let timer;
+        
+        function detect() {
+            // Język przeglądarki (nie kraj): de* → DE, pl* → PL, każdy inny → EN
+            const browser = (navigator.language || 'pl').toLowerCase();
+            
+            if (browser.startsWith('de')) {
+                detected = 'de';
+            } else if (browser.startsWith('pl')) {
+                detected = 'pl';
+            } else {
+                detected = 'en';
+            }
+            
+            updateInterface(detected);
+            highlightDetectedFlag();
+            
+            timer = setTimeout(() => {
+                const t = lang[detected];
+                document.getElementById('info').textContent = t.loading;
+                setTimeout(() => {
+                    document.getElementById('info').textContent = t.redirecting;
+                    setTimeout(redirect, 400);
+                }, 600);
+            }, 900);
+        }
+        
+        function updateInterface(langCode) {
+            const t = lang[langCode];
+            document.getElementById('welcome').textContent = t.welcome;
+            document.getElementById('info').textContent = t.detecting;
+            document.querySelector('.hint').textContent = t.hint;
+            document.documentElement.lang = langCode;
+        }
+        
+        function highlightDetectedFlag() {
+            // Usuń poprzednie podświetlenie
+            document.querySelectorAll('.flag').forEach(flag => {
+                flag.classList.remove('detected');
+            });
+            
+            // Podświetl wykrytą flagę
+            const detectedFlag = document.querySelector(`.flag-${detected}`);
+            if (detectedFlag) {
+                detectedFlag.classList.add('detected');
+            }
+        }
+        
+        function selectLanguage(langCode) {
+            if (timer) {
+                clearTimeout(timer);
+            }
+            
+            detected = langCode;
+            updateInterface(langCode);
+            highlightDetectedFlag();
+            
+            const t = lang[langCode];
+            document.getElementById('info').textContent = t.loading;
+            
+            setTimeout(() => {
+                document.getElementById('info').textContent = t.redirecting;
+                setTimeout(() => redirect(langCode), 300);
+            }, 400);
+        }
+        
+        function redirect(langCode = detected) {
+            const url = { de: 'index-de.html', en: 'index-en.html' }[langCode] || 'index-pl.html';
+            window.location.href = url;
+        }
+        
+        function skip() {
+            if (timer) {
+                clearTimeout(timer);
+            }
+            redirect(detected);
+        }
+        
+        document.addEventListener('DOMContentLoaded', () => {
+            setTimeout(detect, 300);
+            
+            // Event listenery dla flag
+            document.querySelectorAll('.flag').forEach(flag => {
+                flag.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    const langCode = flag.dataset.lang;
+                    selectLanguage(langCode);
+                });
+            });
+        });
+        
+        document.addEventListener('keydown', e => e.key === 'Escape' && skip());
+        document.getElementById('logo').addEventListener('click', skip);
+        
+        setTimeout(() => {
+            document.body.addEventListener('click', e => {
+                if (e.target.id !== 'logo' && !e.target.closest('.flag')) {
+                    skip();
+                }
+            });
+        }, 1000);
+    </script>
+</body>
+</html>
