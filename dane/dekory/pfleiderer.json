@@ -1,0 +1,6261 @@
+[
+ {
+  "producer": "Pfleiderer",
+  "code": "R20404",
+  "structure": "NW",
+  "name": "Aberdeen ciemny",
+  "group": "drewno",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20404",
+  "image": "materiały/dekory/pfleiderer/R20404.webp",
+  "name_de": "Aberdeen dunkel",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Dark Aberdeen",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20404",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20404"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R38002",
+  "structure": "RT / RU",
+  "name": "Akacja",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Akacja"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r38002",
+  "image": "materiały/dekory/pfleiderer/R38002.webp",
+  "name_de": "Akazie",
+  "tags_de": [
+   "Akazie"
+  ],
+  "name_en": "Acacia",
+  "tags_en": [
+   "Acacia"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r38002",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r38002"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R38017",
+  "structure": "NW",
+  "name": "Akacja biała szczotkowana",
+  "group": "drewno",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [
+   "Akacja"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r38017",
+  "image": "materiały/dekory/pfleiderer/R38017.webp",
+  "name_de": "Akazie weiß gebürstet",
+  "tags_de": [
+   "Akazie"
+  ],
+  "name_en": "White Brushed Acacia",
+  "tags_en": [
+   "Acacia"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r38017",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r38017"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R27065",
+  "structure": "FL / VI",
+  "name": "Arlington Maple",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Klon"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r27065",
+  "image": "materiały/dekory/pfleiderer/R27065.webp",
+  "name_de": "Arlington Maple",
+  "tags_de": [
+   "Ahorn"
+  ],
+  "name_en": "Arlington Maple",
+  "tags_en": [
+   "Maple"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r27065",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r27065"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20315",
+  "structure": "NW",
+  "name": "Artisan Oak",
+  "group": "drewno",
+  "products": [
+   "blaty",
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20315",
+  "image": "materiały/dekory/pfleiderer/R20315.webp",
+  "name_de": "Artisan Oak",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Artisan Oak",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20315",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20315"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20454",
+  "structure": "RO / RR",
+  "name": "Artisan Oak antracyt",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20454",
+  "image": "materiały/dekory/pfleiderer/R20454.webp",
+  "name_de": "Artisan Oak anthrazit",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Artisan Oak Anthracite",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20454",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20454"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20455",
+  "structure": "RO / RR / VI",
+  "name": "Balvenie Oak Piaskowy",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20455",
+  "image": "materiały/dekory/pfleiderer/R20455.webp",
+  "name_de": "Balvenie Oak sand",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Balvenie Oak Sand",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20455",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20455"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20456",
+  "structure": "RO / RR / VI",
+  "name": "Balvenie Oak Tabak",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20456",
+  "image": "materiały/dekory/pfleiderer/R20456.webp",
+  "name_de": "Balvenie Oak tabak",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Balvenie Oak Tobacco",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20456",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20456"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R24029",
+  "structure": "FL",
+  "name": "Buk Fiord Jasny",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Buk"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r24029",
+  "image": "materiały/dekory/pfleiderer/R24029.webp",
+  "name_de": "Fjord Buche hell",
+  "tags_de": [
+   "Buche"
+  ],
+  "name_en": "Fjord Beech Light",
+  "tags_en": [
+   "Beech"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r24029",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r24029"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R24101",
+  "structure": "FL",
+  "name": "Buk Kajus",
+  "group": "drewno",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [
+   "Buk"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r24101",
+  "image": "materiały/dekory/pfleiderer/R24101.webp",
+  "name_de": "Kajus Buche",
+  "tags_de": [
+   "Buche"
+  ],
+  "name_en": "Kajus Beech",
+  "tags_en": [
+   "Beech"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r24101",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r24101"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R24006",
+  "structure": "VV",
+  "name": "Buk Młyński",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Buk"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r24006",
+  "image": "materiały/dekory/pfleiderer/R24006.webp",
+  "name_de": "Altmühlbuche",
+  "tags_de": [
+   "Buche"
+  ],
+  "name_en": "Altmuehl Beech",
+  "tags_en": [
+   "Beech"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r24006",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r24006"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R24034",
+  "structure": "VV",
+  "name": "Buk Parzony",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Buk"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r24034",
+  "image": "materiały/dekory/pfleiderer/R24034.webp",
+  "name_de": "Buche gedämpft",
+  "tags_de": [
+   "Buche"
+  ],
+  "name_en": "Steamed Beech",
+  "tags_en": [
+   "Beech"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r24034",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r24034"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R24035",
+  "structure": "VV",
+  "name": "Buk Słoisty",
+  "group": "drewno",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [
+   "Buk"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r24035",
+  "image": "materiały/dekory/pfleiderer/R24035.webp",
+  "name_de": "Buche Blume",
+  "tags_de": [
+   "Buche"
+  ],
+  "name_en": "Bloomed Beech",
+  "tags_en": [
+   "Beech"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r24035",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r24035"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R30157",
+  "structure": "NW / XMRT",
+  "name": "Caletta",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Drewno fantazyjne"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r30157",
+  "image": "materiały/dekory/pfleiderer/R30157.webp",
+  "name_de": "Caletta",
+  "tags_de": [
+   "Fantasieholz"
+  ],
+  "name_en": "Caletta",
+  "tags_en": [
+   "Fantasy wood"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r30157",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r30157"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20463",
+  "structure": "NW",
+  "name": "Connery Cukinia",
+  "group": "drewno",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20463",
+  "image": "materiały/dekory/pfleiderer/R20463.webp",
+  "name_de": "Connery Zucchini",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Connery Zucchini",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20463",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20463"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20462",
+  "structure": "NW",
+  "name": "Connery Fiord",
+  "group": "drewno",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20462",
+  "image": "materiały/dekory/pfleiderer/R20462.webp",
+  "name_de": "Connery Fjord",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Connery Fjord",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20462",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20462"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20457",
+  "structure": "NW",
+  "name": "Connery natur",
+  "group": "drewno",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20457",
+  "image": "materiały/dekory/pfleiderer/R20457.webp",
+  "name_de": "Connery natur",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Connery Natural",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20457",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20457"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20458",
+  "structure": "NW",
+  "name": "Connery truflowy",
+  "group": "drewno",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20458",
+  "image": "materiały/dekory/pfleiderer/R20458.webp",
+  "name_de": "Connery trüffel",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Connery Truffle",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20458",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20458"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20119",
+  "structure": "NW",
+  "name": "Dąb Amerykański",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20119",
+  "image": "materiały/dekory/pfleiderer/R20119.webp",
+  "name_de": "American Oak",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "American Oak",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20119",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20119"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20409",
+  "structure": "RO / RR",
+  "name": "Dąb Artisan szary",
+  "group": "drewno",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20409",
+  "image": "materiały/dekory/pfleiderer/R20409.webp",
+  "name_de": "Artisan Oak grau",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Artisan Oak Grey",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20409",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20409"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20382",
+  "structure": "NW",
+  "name": "Dąb Bijoux",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20382",
+  "image": "materiały/dekory/pfleiderer/R20382.webp",
+  "name_de": "Eiche Bijoux",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Bijoux Oak",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20382",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20382"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20391",
+  "structure": "NW",
+  "name": "Dąb Bijoux Muskat",
+  "group": "drewno",
+  "products": [
+   "blaty",
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20391",
+  "image": "materiały/dekory/pfleiderer/R20391.webp",
+  "name_de": "Eiche Bijoux muskat",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Nutmeg Bijoux Oak",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20391",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20391"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20074",
+  "structure": "RT / RU",
+  "name": "Dąb Bordeaux jasny",
+  "group": "drewno",
+  "products": [
+   "blaty",
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20074",
+  "image": "materiały/dekory/pfleiderer/R20074.webp",
+  "name_de": "Eiche Bordeaux hell",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Bordeaux Oak Light",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20074",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20074"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20033",
+  "structure": "NW / VI",
+  "name": "Dąb Ciemny",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20033",
+  "image": "materiały/dekory/pfleiderer/R20033.webp",
+  "name_de": "Eiche dunkel",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Dark Oak",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20033",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20033"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20038",
+  "structure": "EM / NW",
+  "name": "Dąb Dziki",
+  "group": "drewno",
+  "products": [
+   "blaty",
+   "laminaty",
+   "kompakt",
+   "lakierowane",
+   "plyty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20038",
+  "image": "materiały/dekory/pfleiderer/R20038.webp",
+  "name_de": "Chalet Oak natur",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Natural Chalet Oak",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20038",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20038"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20065",
+  "structure": "NW",
+  "name": "Dąb Grafit",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20065",
+  "image": "materiały/dekory/pfleiderer/R20065.webp",
+  "name_de": "Mountain Oak dunkel",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Dark Mountain Oak",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20065",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20065"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20064",
+  "structure": "NW",
+  "name": "Dąb Górski Szary",
+  "group": "drewno",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20064",
+  "image": "materiały/dekory/pfleiderer/R20064.webp",
+  "name_de": "Mountain Oak grau",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Grey Mountain Oak",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20064",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20064"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20027",
+  "structure": "EM / RT / RU",
+  "name": "Dąb Lancelot",
+  "group": "drewno",
+  "products": [
+   "blaty",
+   "laminaty",
+   "kompakt",
+   "lakierowane",
+   "plyty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20027",
+  "image": "materiały/dekory/pfleiderer/R20027.webp",
+  "name_de": "Pale Lancelot Oak",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Pale Lancelot Oak",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20027",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20027"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20021",
+  "structure": "NW",
+  "name": "Dąb Lindberg",
+  "group": "drewno",
+  "products": [
+   "blaty",
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20021",
+  "image": "materiały/dekory/pfleiderer/R20021.webp",
+  "name_de": "Lindberg Eiche",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Lindberg Oak",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20021",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20021"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20256",
+  "structure": "NW",
+  "name": "Dąb Lorenzo",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20256",
+  "image": "materiały/dekory/pfleiderer/R20256.webp",
+  "name_de": "Eiche Lorenzo",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Lorenzo Oak",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20256",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20256"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20095",
+  "structure": "EM / NW",
+  "name": "Dąb Milano",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "kompakt",
+   "lakierowane",
+   "plyty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20095",
+  "image": "materiały/dekory/pfleiderer/R20095.webp",
+  "name_de": "Eiche Milano",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Milano Oak",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20095",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20095"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20380",
+  "structure": "NW",
+  "name": "Dąb Moirée",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20380",
+  "image": "materiały/dekory/pfleiderer/R20380.webp",
+  "name_de": "Eiche Moirée",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Moirée Oak",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20380",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20380"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20348",
+  "structure": "NW",
+  "name": "Dąb Olejowany",
+  "group": "drewno",
+  "products": [
+   "blaty",
+   "laminaty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20348",
+  "image": "materiały/dekory/pfleiderer/R20348.webp",
+  "name_de": "Eiche geölt",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Oiled Oak",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20348",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20348"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20020",
+  "structure": "RO / RR",
+  "name": "Dąb Piemont Mokka",
+  "group": "drewno",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20020",
+  "image": "materiały/dekory/pfleiderer/R20020.webp",
+  "name_de": "Eiche Piemont mokka",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Mocha Piemont Oak",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20020",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20020"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20006",
+  "structure": "RT / RU",
+  "name": "Dąb Sonoma",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20006",
+  "image": "materiały/dekory/pfleiderer/R20006.webp",
+  "name_de": "Sonoma Eiche",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Sonoma Oak",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20006",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20006"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20128",
+  "structure": "RT / RU",
+  "name": "Dąb Sonoma",
+  "group": "drewno",
+  "products": [
+   "blaty",
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20128",
+  "image": "materiały/dekory/pfleiderer/R20128.webp",
+  "name_de": "Sonoma Eiche hell",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Sonoma Oak Light",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20128",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20128"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20039",
+  "structure": "RT / RU",
+  "name": "Dąb Sonoma Szary",
+  "group": "drewno",
+  "products": [
+   "blaty",
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20039",
+  "image": "materiały/dekory/pfleiderer/R20039.webp",
+  "name_de": "Sonoma Eiche grau",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Grey Sonoma Oak",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20039",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20039"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20031",
+  "structure": "RT / RU",
+  "name": "Dąb Sonoma Trufel",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20031",
+  "image": "materiały/dekory/pfleiderer/R20031.webp",
+  "name_de": "Sonoma Eiche trüffel",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Truffle Sonoma Oak",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20031",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20031"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20234",
+  "structure": "NW",
+  "name": "Dąb Springfield Ciemny",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20234",
+  "image": "materiały/dekory/pfleiderer/R20234.webp",
+  "name_de": "Springfield Oak dunkel",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Dark Springfield Oak",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20234",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20234"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20100",
+  "structure": "NW",
+  "name": "Dąb Style Cynamonowy",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20100",
+  "image": "materiały/dekory/pfleiderer/R20100.webp",
+  "name_de": "Eiche Style zimt",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Style Oak Cinnamon",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20100",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20100"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20351",
+  "structure": "NW",
+  "name": "Flamed Wood",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20351",
+  "image": "materiały/dekory/pfleiderer/R20351.webp",
+  "name_de": "Flamed Wood",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Flamed Wood",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20351",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20351"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R48052",
+  "structure": "FL",
+  "name": "Garbo",
+  "group": "drewno",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [
+   "Drewno fantazyjne"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r48052",
+  "image": "materiały/dekory/pfleiderer/R48052.webp",
+  "name_de": "Garbo",
+  "tags_de": [
+   "Fantasieholz"
+  ],
+  "name_en": "Garbo",
+  "tags_en": [
+   "Fantasy wood"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r48052",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r48052"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R48005",
+  "structure": "RO / RR / VI",
+  "name": "Glamour Wood Jasny",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Drewno fantazyjne"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r48005",
+  "image": "materiały/dekory/pfleiderer/R48005.webp",
+  "name_de": "Glamour Wood hell",
+  "tags_de": [
+   "Fantasieholz"
+  ],
+  "name_en": "Glamour Wood Light",
+  "tags_en": [
+   "Fantasy wood"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r48005",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r48005"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20286",
+  "structure": "NW",
+  "name": "Italian Oak",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20286",
+  "image": "materiały/dekory/pfleiderer/R20286.webp",
+  "name_de": "Italian Oak",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Italian Oak",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20286",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20286"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R42060",
+  "structure": "FL",
+  "name": "Jasna Wiśnia Toulouse",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Wiśnia"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r42060",
+  "image": "materiały/dekory/pfleiderer/R42060.webp",
+  "name_de": "Kirsche Toulouse hell",
+  "tags_de": [
+   "Kirsche"
+  ],
+  "name_en": "Toulouse Cherry Light",
+  "tags_en": [
+   "Cherry"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r42060",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r42060"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R34033",
+  "structure": "NW / VI",
+  "name": "Jesion Górski",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Jesion"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r34033",
+  "image": "materiały/dekory/pfleiderer/R34033.webp",
+  "name_de": "Berg Esche",
+  "tags_de": [
+   "Esche"
+  ],
+  "name_en": "Mountain Ash",
+  "tags_en": [
+   "Ash"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r34033",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r34033"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R34024",
+  "structure": "FL",
+  "name": "Jesion Portland Ciemny",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Jesion"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r34024",
+  "image": "materiały/dekory/pfleiderer/R34024.webp",
+  "name_de": "Portland Ash dunkel",
+  "tags_de": [
+   "Esche"
+  ],
+  "name_en": "Portland Ash Dark",
+  "tags_en": [
+   "Ash"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r34024",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r34024"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R34032",
+  "structure": "FL / VI / XMRT",
+  "name": "Jesion Portland Czarny",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Jesion"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r34032",
+  "image": "materiały/dekory/pfleiderer/R34032.webp",
+  "name_de": "Portland Ash schwarz",
+  "tags_de": [
+   "Esche"
+  ],
+  "name_en": "Portland Ash Black",
+  "tags_en": [
+   "Ash"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r34032",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r34032"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R34015",
+  "structure": "EM",
+  "name": "Jesion Ładoga Ciemny",
+  "group": "drewno",
+  "products": [
+   "kompakt",
+   "lakierowane"
+  ],
+  "tags": [
+   "Jesion"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r34015",
+  "image": "materiały/dekory/pfleiderer/R34015.webp",
+  "name_de": "Esche Ladoga dunkel",
+  "tags_de": [
+   "Esche"
+  ],
+  "name_en": "Ladoga Ash Dark",
+  "tags_en": [
+   "Ash"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r34015",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r34015"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R38000",
+  "structure": "EM / NW / VI",
+  "name": "Kasztan",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "kompakt",
+   "lakierowane",
+   "plyty"
+  ],
+  "tags": [
+   "Kasztan"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r38000",
+  "image": "materiały/dekory/pfleiderer/R38000.webp",
+  "name_de": "Marone",
+  "tags_de": [
+   "Kastanie"
+  ],
+  "name_en": "Chestnut",
+  "tags_en": [
+   "Chestnut"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r38000",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r38000"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R27044",
+  "structure": "FL",
+  "name": "Klon",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Klon"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r27044",
+  "image": "materiały/dekory/pfleiderer/R27044.webp",
+  "name_de": "Spitzahorn",
+  "tags_de": [
+   "Ahorn"
+  ],
+  "name_en": "Norway Maple",
+  "tags_en": [
+   "Maple"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r27044",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r27044"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R27024",
+  "structure": "VV",
+  "name": "Klon Górski",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Klon"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r27024",
+  "image": "materiały/dekory/pfleiderer/R27024.webp",
+  "name_de": "Bergahorn",
+  "tags_de": [
+   "Ahorn"
+  ],
+  "name_en": "Sycamore",
+  "tags_en": [
+   "Maple"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r27024",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r27024"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R27021",
+  "structure": "VV",
+  "name": "Klon Jasny",
+  "group": "drewno",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [
+   "Klon"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r27021",
+  "image": "materiały/dekory/pfleiderer/R27021.webp",
+  "name_de": "Ahorn hell",
+  "tags_de": [
+   "Ahorn"
+  ],
+  "name_en": "Light Maple",
+  "tags_en": [
+   "Maple"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r27021",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r27021"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R27043",
+  "structure": "FL",
+  "name": "Klon Kiruna",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Klon"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r27043",
+  "image": "materiały/dekory/pfleiderer/R27043.webp",
+  "name_de": "Ahorn Kiruna",
+  "tags_de": [
+   "Ahorn"
+  ],
+  "name_en": "Kiruna Maple",
+  "tags_en": [
+   "Maple"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r27043",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r27043"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R27001",
+  "structure": "VV",
+  "name": "Klon Królewski",
+  "group": "drewno",
+  "products": [
+   "blaty",
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Klon"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r27001",
+  "image": "materiały/dekory/pfleiderer/R27001.webp",
+  "name_de": "Königsahorn",
+  "tags_de": [
+   "Ahorn"
+  ],
+  "name_en": "Royal Maple",
+  "tags_en": [
+   "Maple"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r27001",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r27001"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R50095",
+  "structure": "NW",
+  "name": "Laos Teak",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Teak"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r50095",
+  "image": "materiały/dekory/pfleiderer/R50095.webp",
+  "name_de": "Laos Teak",
+  "tags_de": [
+   "Teak"
+  ],
+  "name_en": "Laos Teak",
+  "tags_en": [
+   "Teak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r50095",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r50095"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R37030",
+  "structure": "FL",
+  "name": "Levisa",
+  "group": "drewno",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [
+   "Wiaz"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r37030",
+  "image": "materiały/dekory/pfleiderer/R37030.webp",
+  "name_de": "Levisa",
+  "tags_de": [
+   "Ulme"
+  ],
+  "name_en": "Levisa",
+  "tags_en": [
+   "Elm"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r37030",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r37030"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20485",
+  "structure": "RO / RR",
+  "name": "Lucca Natur",
+  "group": "drewno",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20485",
+  "image": "materiały/dekory/pfleiderer/R20485.webp",
+  "name_de": "Lucca natur",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Lucca Natural",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20485",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20485"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20410",
+  "structure": "RO / RR",
+  "name": "Maryland Oak",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20410",
+  "image": "materiały/dekory/pfleiderer/R20410.webp",
+  "name_de": "Maryland Oak",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Maryland Oak",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20410",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20410"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R55001",
+  "structure": "DU",
+  "name": "Navarra",
+  "group": "drewno",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [
+   "Sosna"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r55001",
+  "image": "materiały/dekory/pfleiderer/R55001.webp",
+  "name_de": "Pinie Navarra",
+  "tags_de": [
+   "Pinie"
+  ],
+  "name_en": "Navarra Pine",
+  "tags_en": [
+   "Pine"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r55001",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r55001"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R30158",
+  "structure": "FL",
+  "name": "Noce Giovanelli",
+  "group": "drewno",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [
+   "Orzech"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r30158",
+  "image": "materiały/dekory/pfleiderer/R30158.webp",
+  "name_de": "Noce Giovanelli",
+  "tags_de": [
+   "Nussbaum"
+  ],
+  "name_en": "Noce Giovanelli",
+  "tags_en": [
+   "Walnut"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r30158",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r30158"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R50094",
+  "structure": "NW",
+  "name": "Nordic Teak",
+  "group": "drewno",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [
+   "Teak"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r50094",
+  "image": "materiały/dekory/pfleiderer/R50094.webp",
+  "name_de": "Nordic Teak",
+  "tags_de": [
+   "Teak"
+  ],
+  "name_en": "Nordic Teak",
+  "tags_en": [
+   "Teak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r50094",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r50094"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R50030",
+  "structure": "FL",
+  "name": "Oliwka Espana",
+  "group": "drewno",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [
+   "Oliwka"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r50030",
+  "image": "materiały/dekory/pfleiderer/R50030.webp",
+  "name_de": "Olive Espagna hell",
+  "tags_de": [
+   "Olivenbaum"
+  ],
+  "name_en": "Spain Olive Light",
+  "tags_en": [
+   "Olivet Wood"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r50030",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r50030"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R55089",
+  "structure": "DU",
+  "name": "Oregon Pine",
+  "group": "drewno",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [
+   "Sosna"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r55089",
+  "image": "materiały/dekory/pfleiderer/R55089.webp",
+  "name_de": "Oregon Pine",
+  "tags_de": [
+   "Pinie"
+  ],
+  "name_en": "Oregon Pine",
+  "tags_en": [
+   "Pine"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r55089",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r55089"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R30013",
+  "structure": "NW",
+  "name": "Orzech Altamira Ciemny",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Orzech"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r30013",
+  "image": "materiały/dekory/pfleiderer/R30013.webp",
+  "name_de": "Altamira Walnut dunkel",
+  "tags_de": [
+   "Nussbaum"
+  ],
+  "name_en": "Altamira Walnut Dark",
+  "tags_en": [
+   "Walnut"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r30013",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r30013"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R30023",
+  "structure": "VV",
+  "name": "Orzech Klepka",
+  "group": "drewno",
+  "products": [
+   "blaty",
+   "laminaty"
+  ],
+  "tags": [
+   "Orzech"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r30023",
+  "image": "materiały/dekory/pfleiderer/R30023.webp",
+  "name_de": "Nußblock",
+  "tags_de": [
+   "Nussbaum"
+  ],
+  "name_en": "Block Walnut",
+  "tags_en": [
+   "Walnut"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r30023",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r30023"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R30011",
+  "structure": "NW",
+  "name": "Orzech Madison",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Orzech"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r30011",
+  "image": "materiały/dekory/pfleiderer/R30011.webp",
+  "name_de": "Madison Walnut",
+  "tags_de": [
+   "Nussbaum"
+  ],
+  "name_en": "Madison Walnut",
+  "tags_en": [
+   "Walnut"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r30011",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r30011"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R30021",
+  "structure": "FL",
+  "name": "Orzech Milano",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Orzech"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r30021",
+  "image": "materiały/dekory/pfleiderer/R30021.webp",
+  "name_de": "Noce Milano",
+  "tags_de": [
+   "Nussbaum"
+  ],
+  "name_en": "Milano Walnut",
+  "tags_en": [
+   "Walnut"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r30021",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r30021"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R30135",
+  "structure": "NW",
+  "name": "Orzech Okapi",
+  "group": "drewno",
+  "products": [
+   "blaty",
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Orzech"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r30135",
+  "image": "materiały/dekory/pfleiderer/R30135.webp",
+  "name_de": "Okapi Walnut",
+  "tags_de": [
+   "Nussbaum"
+  ],
+  "name_en": "Okapi Walnut",
+  "tags_en": [
+   "Walnut"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r30135",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r30135"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R30001",
+  "structure": "VV",
+  "name": "Orzech Standard",
+  "group": "drewno",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [
+   "Orzech"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r30001",
+  "image": "materiały/dekory/pfleiderer/R30001.webp",
+  "name_de": "Nussbaum Standard",
+  "tags_de": [
+   "Nussbaum"
+  ],
+  "name_en": "Standard Walnut",
+  "tags_en": [
+   "Walnut"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r30001",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r30001"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R55004",
+  "structure": "DU / EM",
+  "name": "Ponderosa Pine",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "kompakt",
+   "lakierowane"
+  ],
+  "tags": [
+   "Sosna"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r55004",
+  "image": "materiały/dekory/pfleiderer/R55004.webp",
+  "name_de": "Ponderosa Pine",
+  "tags_de": [
+   "Pinie"
+  ],
+  "name_en": "Ponderosa Pine",
+  "tags_en": [
+   "Pine"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r55004",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r55004"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R30159",
+  "structure": "NW / VI",
+  "name": "Preston",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Orzech"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r30159",
+  "image": "materiały/dekory/pfleiderer/R30159.webp",
+  "name_de": "Preston",
+  "tags_de": [
+   "Nussbaum"
+  ],
+  "name_en": "Preston",
+  "tags_en": [
+   "Walnut"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r30159",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r30159"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20383",
+  "structure": "NW",
+  "name": "Pure Oak",
+  "group": "drewno",
+  "products": [
+   "blaty",
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20383",
+  "image": "materiały/dekory/pfleiderer/R20383.webp",
+  "name_de": "Pure Oak",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Pure Oak",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20383",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20383"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R50004",
+  "structure": "RT / RU",
+  "name": "Sangha Wenge",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Wenge"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r50004",
+  "image": "materiały/dekory/pfleiderer/R50004.webp",
+  "name_de": "Sangha Wenge natur",
+  "tags_de": [
+   "Wenge"
+  ],
+  "name_en": "Natural Sangha Wenge",
+  "tags_en": [
+   "Wenge"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r50004",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r50004"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R20453",
+  "structure": "RO / RR / VI",
+  "name": "Shelby Oak",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Dąb"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r20453",
+  "image": "materiały/dekory/pfleiderer/R20453.webp",
+  "name_de": "Shelby Oak",
+  "tags_de": [
+   "Eiche"
+  ],
+  "name_en": "Shelby Oak",
+  "tags_en": [
+   "Oak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r20453",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r20453"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R55011",
+  "structure": "DU",
+  "name": "Sosna Anderson Biała",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Sosna"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r55011",
+  "image": "materiały/dekory/pfleiderer/R55011.webp",
+  "name_de": "Anderson Pine weiß",
+  "tags_de": [
+   "Pinie"
+  ],
+  "name_en": "Anderson Pine White",
+  "tags_en": [
+   "Pine"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r55011",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r55011"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R55006",
+  "structure": "DU",
+  "name": "Sosna Fano Biała",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Sosna"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r55006",
+  "image": "materiały/dekory/pfleiderer/R55006.webp",
+  "name_de": "Pinie Fano weiß",
+  "tags_de": [
+   "Pinie"
+  ],
+  "name_en": "Fano Pine White",
+  "tags_en": [
+   "Pine"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r55006",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r55006"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R55064",
+  "structure": "FL",
+  "name": "Sosna Nadmorska",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Sosna"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r55064",
+  "image": "materiały/dekory/pfleiderer/R55064.webp",
+  "name_de": "Seekiefer",
+  "tags_de": [
+   "Kiefer"
+  ],
+  "name_en": "Jerusalem Pine",
+  "tags_en": [
+   "Pine"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r55064",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r55064"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R48058",
+  "structure": "SE",
+  "name": "Strada antracyt",
+  "group": "drewno",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [
+   "Drewno fantazyjne"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r48058",
+  "image": "materiały/dekory/pfleiderer/R48058.webp",
+  "name_de": "Strada anthrazit",
+  "tags_de": [
+   "Fantasieholz"
+  ],
+  "name_en": "Anthracite Strada",
+  "tags_en": [
+   "Fantasy wood"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r48058",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r48058"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R48057",
+  "structure": "SE",
+  "name": "Strada natur",
+  "group": "drewno",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [
+   "Drewno fantazyjne"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r48057",
+  "image": "materiały/dekory/pfleiderer/R48057.webp",
+  "name_de": "Strada natur",
+  "tags_de": [
+   "Fantasieholz"
+  ],
+  "name_en": "Natural Strada",
+  "tags_en": [
+   "Fantasy wood"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r48057",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r48057"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R50084",
+  "structure": "EM",
+  "name": "Teak Złoty",
+  "group": "drewno",
+  "products": [
+   "kompakt",
+   "lakierowane"
+  ],
+  "tags": [
+   "Teak"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r50084",
+  "image": "materiały/dekory/pfleiderer/R50084.webp",
+  "name_de": "Golden Teak",
+  "tags_de": [
+   "Teak"
+  ],
+  "name_en": "Golden Teak",
+  "tags_en": [
+   "Teak"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r50084",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r50084"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R55087",
+  "structure": "DU",
+  "name": "Valetta Pine",
+  "group": "drewno",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [
+   "Sosna"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r55087",
+  "image": "materiały/dekory/pfleiderer/R55087.webp",
+  "name_de": "Valetta Pine",
+  "tags_de": [
+   "Pinie"
+  ],
+  "name_en": "Valetta Pine",
+  "tags_en": [
+   "Pine"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r55087",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r55087"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R55072",
+  "structure": "FL",
+  "name": "Willow Biały",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Sosna"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r55072",
+  "image": "materiały/dekory/pfleiderer/R55072.webp",
+  "name_de": "Willow weiß",
+  "tags_de": [
+   "Pinie"
+  ],
+  "name_en": "Willow White",
+  "tags_en": [
+   "Pine"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r55072",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r55072"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R37016",
+  "structure": "RO / RR",
+  "name": "Wiąz Salisbury Naturalny",
+  "group": "drewno",
+  "products": [
+   "blaty",
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Wiąz"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r37016",
+  "image": "materiały/dekory/pfleiderer/R37016.webp",
+  "name_de": "Rüster Salisbury natur",
+  "tags_de": [
+   "Rüster"
+  ],
+  "name_en": "Salisbury Elm Natural",
+  "tags_en": [
+   "Elm"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r37016",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r37016"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R37017",
+  "structure": "RO / RR / XMRT",
+  "name": "Wiąz Salisbury Szary",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Wiąz"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r37017",
+  "image": "materiały/dekory/pfleiderer/R37017.webp",
+  "name_de": "Rüster Salisbury grau",
+  "tags_de": [
+   "Rüster"
+  ],
+  "name_en": "Salisbury Elm Grey",
+  "tags_en": [
+   "Elm"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r37017",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r37017"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R42006",
+  "structure": "FL",
+  "name": "Wiśnia Havana",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Wiśnia"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r42006",
+  "image": "materiały/dekory/pfleiderer/R42006.webp",
+  "name_de": "Kirsche Havanna",
+  "tags_de": [
+   "Kirsche"
+  ],
+  "name_en": "Havanna Cherry",
+  "tags_en": [
+   "Cherry"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r42006",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r42006"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "R42056",
+  "structure": "FL / VI",
+  "name": "Wiśnia Toulouse",
+  "group": "drewno",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [
+   "Wiśnia"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/r42056",
+  "image": "materiały/dekory/pfleiderer/R42056.webp",
+  "name_de": "Kirsche Toulouse",
+  "tags_de": [
+   "Kirsche"
+  ],
+  "name_en": "Toulouse Cherry",
+  "tags_en": [
+   "Cherry"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/r42056",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/r42056"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "S68048",
+  "structure": "FG",
+  "name": "Abruzzo colore",
+  "group": "kamien-materialy",
+  "products": [
+   "blaty",
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/s68048",
+  "image": "materiały/dekory/pfleiderer/S68048.webp",
+  "name_de": "Abruzzo colore",
+  "name_en": "Abruzzo Colore",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/s68048",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/s68048"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "F76023",
+  "structure": "VV",
+  "name": "Alu Szlifowane",
+  "group": "kamien-materialy",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/f76023",
+  "image": "materiały/dekory/pfleiderer/F76023.webp",
+  "name_de": "Alu geschliffen",
+  "name_en": "Brushed Aluminium",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/f76023",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/f76023"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "M80000",
+  "structure": "HG",
+  "name": "Aluminium 1, Efekt Stal Nierdzewna",
+  "group": "kamien-materialy",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/m80000",
+  "image": "materiały/dekory/pfleiderer/M80000.webp",
+  "name_de": "Echt Alu 1 Edelstahl",
+  "name_en": "Alu 1, Stainless Steel Effect",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/m80000",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/m80000"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "M80001",
+  "structure": "HG",
+  "name": "Aluminium 2, Efekt Nikiel",
+  "group": "kamien-materialy",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/m80001",
+  "image": "materiały/dekory/pfleiderer/M80001.webp",
+  "name_de": "Echt Alu 2 Nickel",
+  "name_en": "Alu 2, Nickel Effect",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/m80001",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/m80001"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "F76141",
+  "structure": "SE",
+  "name": "Alux Czarny",
+  "group": "kamien-materialy",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/f76141",
+  "image": "materiały/dekory/pfleiderer/F76141.webp",
+  "name_de": "Alux schwarz",
+  "name_en": "Alux Black",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/f76141",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/f76141"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "F76159",
+  "structure": "SE",
+  "name": "Alux caviar",
+  "group": "kamien-materialy",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/f76159",
+  "image": "materiały/dekory/pfleiderer/F76159.webp",
+  "name_de": "Alux caviar",
+  "name_en": "Alux Caviar",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/f76159",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/f76159"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "F76160",
+  "structure": "SE",
+  "name": "Alux champagner",
+  "group": "kamien-materialy",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/f76160",
+  "image": "materiały/dekory/pfleiderer/F76160.webp",
+  "name_de": "Alux champagner",
+  "name_en": "Alux Champagne",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/f76160",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/f76160"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "F76183",
+  "structure": "SE",
+  "name": "Alux dark blue",
+  "group": "kamien-materialy",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/f76183",
+  "image": "materiały/dekory/pfleiderer/F76183.webp",
+  "name_de": "Alux dark blue",
+  "name_en": "Dark Blue Alux",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/f76183",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/f76183"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "F76186",
+  "structure": "SE",
+  "name": "Alux dark green",
+  "group": "kamien-materialy",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/f76186",
+  "image": "materiały/dekory/pfleiderer/F76186.webp",
+  "name_de": "Alux dark green",
+  "name_en": "Dark Green Alux",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/f76186",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/f76186"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "F76158",
+  "structure": "SE",
+  "name": "Alux gold",
+  "group": "kamien-materialy",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/f76158",
+  "image": "materiały/dekory/pfleiderer/F76158.webp",
+  "name_de": "Alux gold",
+  "name_en": "Alux Gold",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/f76158",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/f76158"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "F76172",
+  "structure": "SE",
+  "name": "Alux rosé",
+  "group": "kamien-materialy",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/f76172",
+  "image": "materiały/dekory/pfleiderer/F76172.webp",
+  "name_de": "Alux rosé",
+  "name_en": "Alux Rosé",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/f76172",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/f76172"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "F76171",
+  "structure": "SE",
+  "name": "Alux viola",
+  "group": "kamien-materialy",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/f76171",
+  "image": "materiały/dekory/pfleiderer/F76171.webp",
+  "name_de": "Alux viola",
+  "name_en": "Alux Violet",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/f76171",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/f76171"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "F70014",
+  "structure": "SD",
+  "name": "Antracyt Metalik",
+  "group": "kamien-materialy",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/f70014",
+  "image": "materiały/dekory/pfleiderer/F70014.webp",
+  "name_de": "Anthrazit metallic",
+  "name_en": "Anthracite Metallic",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/f70014",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/f70014"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "S63013",
+  "structure": "MS / XMSM",
+  "name": "Bazalt Trasimeno",
+  "group": "kamien-materialy",
+  "products": [
+   "blaty",
+   "laminaty"
+  ],
+  "tags": [
+   "Marmur"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/s63013",
+  "image": "materiały/dekory/pfleiderer/S63013.webp",
+  "name_de": "Trasimeno basalt",
+  "tags_de": [
+   "Marmor"
+  ],
+  "name_en": "Trasimeno Basalt",
+  "tags_en": [
+   "Marble"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/s63013",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/s63013"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "F76044",
+  "structure": "CA / CE / CM",
+  "name": "Bellato szary",
+  "group": "kamien-materialy",
+  "products": [
+   "blaty",
+   "laminaty",
+   "kompakt",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/f76044",
+  "image": "materiały/dekory/pfleiderer/F76044.webp",
+  "name_de": "Bellato grau",
+  "name_en": "Bellato Grey",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/f76044",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/f76044"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "S60036",
+  "structure": "CA / CE / EM",
+  "name": "Beton klasyczny",
+  "group": "kamien-materialy",
+  "products": [
+   "laminaty",
+   "kompakt",
+   "lakierowane",
+   "plyty"
+  ],
+  "tags": [
+   "Beton"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/s60036",
+  "image": "materiały/dekory/pfleiderer/S60036.webp",
+  "name_de": "Classic Beton",
+  "tags_de": [
+   "Beton"
+  ],
+  "name_en": "Classic Concrete",
+  "tags_en": [
+   "Concrete"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/s60036",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/s60036"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "S63063",
+  "structure": "CA / CE / XMSM",
+  "name": "Botticino",
+  "group": "kamien-materialy",
+  "products": [
+   "blaty",
+   "laminaty"
+  ],
+  "tags": [
+   "Marmur"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/s63063",
+  "image": "materiały/dekory/pfleiderer/S63063.webp",
+  "name_de": "Botticino",
+  "tags_de": [
+   "Marmor"
+  ],
+  "name_en": "Botticino",
+  "tags_en": [
+   "Marble"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/s63063",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/s63063"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "S63021",
+  "structure": "MS",
+  "name": "Breccia Paradiso",
+  "group": "kamien-materialy",
+  "products": [
+   "blaty"
+  ],
+  "tags": [
+   "Marmur"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/s63021",
+  "image": "materiały/dekory/pfleiderer/S63021.webp",
+  "name_de": "Breccia Paradiso",
+  "tags_de": [
+   "Marmor"
+  ],
+  "name_en": "Breccia Paradiso",
+  "tags_en": [
+   "Marble"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/s63021",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/s63021"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "S62025",
+  "structure": "XMVO",
+  "name": "Carniglia",
+  "group": "kamien-materialy",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [
+   "Piaskowiec"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/s62025",
+  "image": "materiały/dekory/pfleiderer/S62025.webp",
+  "name_de": "Carniglia",
+  "tags_de": [
+   "Sandstein"
+  ],
+  "name_en": "Carniglia",
+  "tags_en": [
+   "Sandstone"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/s62025",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/s62025"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "F70002",
+  "structure": "SD",
+  "name": "Cava Beż",
+  "group": "kamien-materialy",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/f70002",
+  "image": "materiały/dekory/pfleiderer/F70002.webp",
+  "name_de": "Cava beige",
+  "name_en": "Cava Beige",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/f70002",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/f70002"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "S63044",
+  "structure": "SM / XMSM",
+  "name": "Caviar Black",
+  "group": "kamien-materialy",
+  "products": [
+   "blaty",
+   "laminaty"
+  ],
+  "tags": [
+   "Marmur"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/s63044",
+  "image": "materiały/dekory/pfleiderer/S63044.webp",
+  "name_de": "Caviar black",
+  "tags_de": [
+   "Marmor"
+  ],
+  "name_en": "Caviar Black",
+  "tags_en": [
+   "Marble"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/s63044",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/s63044"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "S63067",
+  "structure": "SM",
+  "name": "Caviar Gold",
+  "group": "kamien-materialy",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [
+   "Marmur"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/s63067",
+  "image": "materiały/dekory/pfleiderer/S63067.webp",
+  "name_de": "Caviar gold",
+  "tags_de": [
+   "Marmor"
+  ],
+  "name_en": "Caviar Gold",
+  "tags_en": [
+   "Marble"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/s63067",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/s63067"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "S63068",
+  "structure": "SM",
+  "name": "Caviar Green",
+  "group": "kamien-materialy",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [
+   "Marmur"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/s63068",
+  "image": "materiały/dekory/pfleiderer/S63068.webp",
+  "name_de": "Caviar grün",
+  "tags_de": [
+   "Marmor"
+  ],
+  "name_en": "Caviar Green",
+  "tags_en": [
+   "Marble"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/s63068",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/s63068"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "S63066",
+  "structure": "SM",
+  "name": "Caviar Silver",
+  "group": "kamien-materialy",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [
+   "Marmur"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/s63066",
+  "image": "materiały/dekory/pfleiderer/S63066.webp",
+  "name_de": "Caviar silber",
+  "tags_de": [
+   "Marmor"
+  ],
+  "name_en": "Caviar Silver",
+  "tags_en": [
+   "Marble"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/s63066",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/s63066"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "S68036",
+  "structure": "CA / CE / CM",
+  "name": "Cento",
+  "group": "kamien-materialy",
+  "products": [
+   "blaty",
+   "laminaty",
+   "kompakt"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/s68036",
+  "image": "materiały/dekory/pfleiderer/S68036.webp",
+  "name_de": "Cento",
+  "name_en": "Cento",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/s68036",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/s68036"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "F76026",
+  "structure": "CR",
+  "name": "Ceramic Rust",
+  "group": "kamien-materialy",
+  "products": [
+   "blaty",
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/f76026",
+  "image": "materiały/dekory/pfleiderer/F76026.webp",
+  "name_de": "Ceramico Rost",
+  "name_en": "Ceramic Rust",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/f76026",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/f76026"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "S63069",
+  "structure": "CA / CM / SD",
+  "name": "Cracked Marble kitt",
+  "group": "kamien-materialy",
+  "products": [
+   "blaty",
+   "laminaty",
+   "kompakt"
+  ],
+  "tags": [
+   "Marmur"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/s63069",
+  "image": "materiały/dekory/pfleiderer/S63069.webp",
+  "name_de": "Cracked Marble kitt",
+  "tags_de": [
+   "Marmor"
+  ],
+  "name_en": "Cracked Marble Plaster",
+  "tags_en": [
+   "Marble"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/s63069",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/s63069"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "S60019",
+  "structure": "CR",
+  "name": "Crick",
+  "group": "kamien-materialy",
+  "products": [
+   "blaty",
+   "laminaty"
+  ],
+  "tags": [
+   "Beton"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/s60019",
+  "image": "materiały/dekory/pfleiderer/S60019.webp",
+  "name_de": "Crick",
+  "tags_de": [
+   "Beton"
+  ],
+  "name_en": "Crick",
+  "tags_en": [
+   "Concrete"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/s60019",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/s60019"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "S64011",
+  "structure": "EM / PT",
+  "name": "Deep Slate",
+  "group": "kamien-materialy",
+  "products": [
+   "blaty",
+   "laminaty",
+   "kompakt",
+   "lakierowane"
+  ],
+  "tags": [
+   "Łupek"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/s64011",
+  "image": "materiały/dekory/pfleiderer/S64011.webp",
+  "name_de": "Deep Slate",
+  "tags_de": [
+   "Schiefer"
+  ],
+  "name_en": "Deep Slate",
+  "tags_en": [
+   "Slate"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/s64011",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/s64011"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "F79030",
+  "structure": "SD",
+  "name": "Diva",
+  "group": "kamien-materialy",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/f79030",
+  "image": "materiały/dekory/pfleiderer/F79030.webp",
+  "name_de": "Diva",
+  "name_en": "Diva",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/f79030",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/f79030"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "S68055",
+  "structure": "SD",
+  "name": "Dumont",
+  "group": "kamien-materialy",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/s68055",
+  "image": "materiały/dekory/pfleiderer/S68055.webp",
+  "name_de": "Dumont",
+  "name_en": "Dumont",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/s68055",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/s68055"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "F79934",
+  "structure": "CA / CE / CR",
+  "name": "Ferro Czarny",
+  "group": "kamien-materialy",
+  "products": [
+   "blaty",
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/f79934",
+  "image": "materiały/dekory/pfleiderer/F79934.webp",
+  "name_de": "Ferro schwarz",
+  "name_en": "Ferro Black",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/f79934",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/f79934"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "F76016",
+  "structure": "VO",
+  "name": "Flash Czarny",
+  "group": "kamien-materialy",
+  "products": [
+   "blaty",
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/f76016",
+  "image": "materiały/dekory/pfleiderer/F76016.webp",
+  "name_de": "Flash black",
+  "name_en": "Flash Black",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/f76016",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/f76016"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "S63045",
+  "structure": "CM / SD / SM",
+  "name": "India White",
+  "group": "kamien-materialy",
+  "products": [
+   "blaty",
+   "laminaty",
+   "kompakt"
+  ],
+  "tags": [
+   "Marmur"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/s63045",
+  "image": "materiały/dekory/pfleiderer/S63045.webp",
+  "name_de": "India white",
+  "tags_de": [
+   "Marmor"
+  ],
+  "name_en": "India White",
+  "tags_en": [
+   "Marble"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/s63045",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/s63045"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "F76112",
+  "structure": "SE",
+  "name": "Inox Szary",
+  "group": "kamien-materialy",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/f76112",
+  "image": "materiały/dekory/pfleiderer/F76112.webp",
+  "name_de": "Inox grau",
+  "name_en": "Inox Grey",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/f76112",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/f76112"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "S61011",
+  "structure": "VO",
+  "name": "Ipanema Biała",
+  "group": "kamien-materialy",
+  "products": [
+   "blaty",
+   "laminaty"
+  ],
+  "tags": [
+   "Granit / Kamień Krystaliczny"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/s61011",
+  "image": "materiały/dekory/pfleiderer/S61011.webp",
+  "name_de": "Ipanema weiß",
+  "tags_de": [
+   "Granit / Kristalline Steine"
+  ],
+  "name_en": "Ipanema White",
+  "tags_en": [
+   "Granite / Crystal"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/s61011",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/s61011"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "F79031",
+  "structure": "SD",
+  "name": "Jungle blue",
+  "group": "kamien-materialy",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/f79031",
+  "image": "materiały/dekory/pfleiderer/F79031.webp",
+  "name_de": "Jungle blue",
+  "name_en": "Jungle Blue",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/f79031",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/f79031"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "S68056",
+  "structure": "CA / CE / VO",
+  "name": "Jupiter Piaskowy",
+  "group": "kamien-materialy",
+  "products": [
+   "blaty",
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/s68056",
+  "image": "materiały/dekory/pfleiderer/S68056.webp",
+  "name_de": "Jupiter sand",
+  "name_en": "Jupiter Sand",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/s68056",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/s68056"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "S68057",
+  "structure": "CA / CE / VO",
+  "name": "Jupiter moon",
+  "group": "kamien-materialy",
+  "products": [
+   "blaty",
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/s68057",
+  "image": "materiały/dekory/pfleiderer/S68057.webp",
+  "name_de": "Jupiter moon",
+  "name_en": "Jupiter Moon",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/s68057",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/s68057"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "F76110",
+  "structure": "SD",
+  "name": "Kito Brązowy",
+  "group": "kamien-materialy",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/f76110",
+  "image": "materiały/dekory/pfleiderer/F76110.webp",
+  "name_de": "Kito Bronze",
+  "name_en": "Kito Bronze",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/f76110",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/f76110"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "F76111",
+  "structure": "SD",
+  "name": "Kito Stalowy",
+  "group": "kamien-materialy",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/f76111",
+  "image": "materiały/dekory/pfleiderer/F76111.webp",
+  "name_de": "Kito Stahl",
+  "name_en": "Kito Steel",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/f76111",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/f76111"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "S68035",
+  "structure": "BR",
+  "name": "Kwarc Szary",
+  "group": "kamien-materialy",
+  "products": [
+   "blaty",
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/s68035",
+  "image": "materiały/dekory/pfleiderer/S68035.webp",
+  "name_de": "Quarz grau",
+  "name_en": "Quartz Grey",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/s68035",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/s68035"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "F76001",
+  "structure": "CA / CE",
+  "name": "Loftec",
+  "group": "kamien-materialy",
+  "products": [
+   "blaty",
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/f76001",
+  "image": "materiały/dekory/pfleiderer/F76001.webp",
+  "name_de": "Loftec",
+  "name_en": "Loftec",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/f76001",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/f76001"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "S63009",
+  "structure": "CM / MS / SD",
+  "name": "Marmur Carrara",
+  "group": "kamien-materialy",
+  "products": [
+   "blaty",
+   "laminaty",
+   "kompakt"
+  ],
+  "tags": [
+   "Marmur"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/s63009",
+  "image": "materiały/dekory/pfleiderer/S63009.webp",
+  "name_de": "Marmor Carrara",
+  "tags_de": [
+   "Marmor"
+  ],
+  "name_en": "Carrara Marble",
+  "tags_en": [
+   "Marble"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/s63009",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/s63009"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "S63059",
+  "structure": "CA / CE",
+  "name": "Marmur Larsos",
+  "group": "kamien-materialy",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [
+   "Marmur"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/s63059",
+  "image": "materiały/dekory/pfleiderer/S63059.webp",
+  "name_de": "Marmor Larsos",
+  "tags_de": [
+   "Marmor"
+  ],
+  "name_en": "Larsos Marble",
+  "tags_en": [
+   "Marble"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/s63059",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/s63059"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "S63070",
+  "structure": "CA / CE / SD",
+  "name": "Marmur Lugano",
+  "group": "kamien-materialy",
+  "products": [
+   "blaty",
+   "laminaty"
+  ],
+  "tags": [
+   "Marmur"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/s63070",
+  "image": "materiały/dekory/pfleiderer/S63070.webp",
+  "name_de": "Marmor Lugano",
+  "tags_de": [
+   "Marmor"
+  ],
+  "name_en": "Lugano Marble",
+  "tags_en": [
+   "Marble"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/s63070",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/s63070"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "S63014",
+  "structure": "XMSM",
+  "name": "Marmur Roma",
+  "group": "kamien-materialy",
+  "products": [
+   "blaty",
+   "laminaty"
+  ],
+  "tags": [
+   "Marmur"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/s63014",
+  "image": "materiały/dekory/pfleiderer/S63014.webp",
+  "name_de": "Marmo Roma",
+  "tags_de": [
+   "Marmor"
+  ],
+  "name_en": "Roma Marble",
+  "tags_en": [
+   "Marble"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/s63014",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/s63014"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "F76185",
+  "structure": "SD",
+  "name": "Mesh bronze",
+  "group": "kamien-materialy",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/f76185",
+  "image": "materiały/dekory/pfleiderer/F76185.webp",
+  "name_de": "Mesh bronze",
+  "name_en": "Bronze Mesh",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/f76185",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/f76185"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "F76184",
+  "structure": "SD",
+  "name": "Mesh silber",
+  "group": "kamien-materialy",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/f76184",
+  "image": "materiały/dekory/pfleiderer/F76184.webp",
+  "name_de": "Mesh silber",
+  "name_en": "Silver Mesh",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/f76184",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/f76184"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "F70008",
+  "structure": "SD",
+  "name": "Metallic Toffee",
+  "group": "kamien-materialy",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/f70008",
+  "image": "materiały/dekory/pfleiderer/F70008.webp",
+  "name_de": "Toffee metallic",
+  "name_en": "Metallic Toffee",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/f70008",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/f70008"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "F76113",
+  "structure": "SD",
+  "name": "Metex Srebrny",
+  "group": "kamien-materialy",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/f76113",
+  "image": "materiały/dekory/pfleiderer/F76113.webp",
+  "name_de": "Metex silber",
+  "name_en": "Metex Silver",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/f76113",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/f76113"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "F76115",
+  "structure": "EM",
+  "name": "Metex Stalowy",
+  "group": "kamien-materialy",
+  "products": [
+   "kompakt",
+   "lakierowane"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/f76115",
+  "image": "materiały/dekory/pfleiderer/F76115.webp",
+  "name_de": "Metex Stahl",
+  "name_en": "Metex Steel",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/f76115",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/f76115"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "S63028",
+  "structure": "CM / MS / XMSM",
+  "name": "Nero Portoro",
+  "group": "kamien-materialy",
+  "products": [
+   "blaty",
+   "laminaty",
+   "kompakt"
+  ],
+  "tags": [
+   "Marmur"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/s63028",
+  "image": "materiały/dekory/pfleiderer/S63028.webp",
+  "name_de": "Nero Portoro",
+  "tags_de": [
+   "Marmor"
+  ],
+  "name_en": "Nero Portoro",
+  "tags_en": [
+   "Marble"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/s63028",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/s63028"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "F76037",
+  "structure": "EM",
+  "name": "Phoenix Brązowy",
+  "group": "kamien-materialy",
+  "products": [
+   "kompakt",
+   "lakierowane"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/f76037",
+  "image": "materiały/dekory/pfleiderer/F76037.webp",
+  "name_de": "Phoenix braun",
+  "name_en": "Phoenix Brown",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/f76037",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/f76037"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "F79028",
+  "structure": "SD",
+  "name": "Piquée Bronze",
+  "group": "kamien-materialy",
+  "products": [
+   "blaty",
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/f79028",
+  "image": "materiały/dekory/pfleiderer/F79028.webp",
+  "name_de": "Piquée Bronze",
+  "name_en": "Bronze Piquée",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/f79028",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/f79028"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "F73009",
+  "structure": "BR",
+  "name": "Quartz Stone",
+  "group": "kamien-materialy",
+  "products": [
+   "blaty",
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/f73009",
+  "image": "materiały/dekory/pfleiderer/F73009.webp",
+  "name_de": "Glitterstone light",
+  "name_en": "Quartz Stone",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/f73009",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/f73009"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "F76028",
+  "structure": "FG",
+  "name": "Rabac",
+  "group": "kamien-materialy",
+  "products": [
+   "blaty",
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/f76028",
+  "image": "materiały/dekory/pfleiderer/F76028.webp",
+  "name_de": "Rabac",
+  "name_en": "Rabac",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/f76028",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/f76028"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "S63075",
+  "structure": "CM / PT",
+  "name": "Romeo",
+  "group": "kamien-materialy",
+  "products": [
+   "blaty",
+   "laminaty",
+   "kompakt"
+  ],
+  "tags": [
+   "Marmur"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/s63075",
+  "image": "materiały/dekory/pfleiderer/S63075.webp",
+  "name_de": "Romeo",
+  "tags_de": [
+   "Marmor"
+  ],
+  "name_en": "Romeo",
+  "tags_en": [
+   "Marble"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/s63075",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/s63075"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "S63077",
+  "structure": "CA / CE",
+  "name": "Shiyan",
+  "group": "kamien-materialy",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [
+   "Marmur"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/s63077",
+  "image": "materiały/dekory/pfleiderer/S63077.webp",
+  "name_de": "Shiyan",
+  "tags_de": [
+   "Marmor"
+  ],
+  "name_en": "Shiyan",
+  "tags_en": [
+   "Marble"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/s63077",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/s63077"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "S60011",
+  "structure": "FG",
+  "name": "Smooth Concrete Graphite",
+  "group": "kamien-materialy",
+  "products": [
+   "blaty",
+   "laminaty"
+  ],
+  "tags": [
+   "Beton"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/s60011",
+  "image": "materiały/dekory/pfleiderer/S60011.webp",
+  "name_de": "Smooth concrete graphit",
+  "tags_de": [
+   "Beton"
+  ],
+  "name_en": "Smooth Concrete Graphite",
+  "tags_en": [
+   "Concrete"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/s60011",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/s60011"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "F76006",
+  "structure": "EM / VV",
+  "name": "Stal Hartowana",
+  "group": "kamien-materialy",
+  "products": [
+   "blaty",
+   "laminaty",
+   "kompakt",
+   "lakierowane"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/f76006",
+  "image": "materiały/dekory/pfleiderer/F76006.webp",
+  "name_de": "Stahl geglüht",
+  "name_en": "Tempered Steel",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/f76006",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/f76006"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "F70015",
+  "structure": "SD",
+  "name": "Szary Metalik",
+  "group": "kamien-materialy",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/f70015",
+  "image": "materiały/dekory/pfleiderer/F70015.webp",
+  "name_de": "Grau metallic",
+  "name_en": "Grey Metallic",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/f70015",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/f70015"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "F76142",
+  "structure": "CA / CE / XMVO",
+  "name": "Terracotta",
+  "group": "kamien-materialy",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/f76142",
+  "image": "materiały/dekory/pfleiderer/F76142.webp",
+  "name_de": "Terracotta",
+  "name_en": "Terracotta",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/f76142",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/f76142"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "F76146",
+  "structure": "CA / CE / XMSM",
+  "name": "Terrazzo Brązowe",
+  "group": "kamien-materialy",
+  "products": [
+   "blaty",
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/f76146",
+  "image": "materiały/dekory/pfleiderer/F76146.webp",
+  "name_de": "Terrazzo bronze",
+  "name_en": "Terrazzo Bronze",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/f76146",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/f76146"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "S64012",
+  "structure": "PT / XMVO",
+  "name": "Tibet",
+  "group": "kamien-materialy",
+  "products": [
+   "blaty",
+   "laminaty"
+  ],
+  "tags": [
+   "Łupek"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/s64012",
+  "image": "materiały/dekory/pfleiderer/S64012.webp",
+  "name_de": "Tibet",
+  "tags_de": [
+   "Schiefer"
+  ],
+  "name_en": "Tibet",
+  "tags_en": [
+   "Slate"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/s64012",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/s64012"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "S63074",
+  "structure": "CM / PT",
+  "name": "Titian",
+  "group": "kamien-materialy",
+  "products": [
+   "blaty",
+   "laminaty",
+   "kompakt"
+  ],
+  "tags": [
+   "Marmur"
+  ],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/s63074",
+  "image": "materiały/dekory/pfleiderer/S63074.webp",
+  "name_de": "Titian",
+  "tags_de": [
+   "Marmor"
+  ],
+  "name_en": "Titian",
+  "tags_en": [
+   "Marble"
+  ],
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/s63074",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/s63074"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "S68013",
+  "structure": "VO",
+  "name": "Wapień Czarny",
+  "group": "kamien-materialy",
+  "products": [
+   "blaty",
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/s68013",
+  "image": "materiały/dekory/pfleiderer/S68013.webp",
+  "name_de": "Speckstein schwarz",
+  "name_en": "Black Limestone",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/s68013",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/s68013"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U19007",
+  "structure": "SD",
+  "name": "Agawa",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u19007",
+  "image": "materiały/dekory/pfleiderer/U19007.webp",
+  "name_de": "Agave",
+  "name_en": "Agave",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u19007",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u19007"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U12083",
+  "structure": "SD",
+  "name": "Alabaster",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u12083",
+  "image": "materiały/dekory/pfleiderer/U12083.webp",
+  "name_de": "Alabaster",
+  "name_en": "Alabaster",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u12083",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u12083"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U16066",
+  "structure": "MP / SD / VV",
+  "name": "Amy",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u16066",
+  "image": "materiały/dekory/pfleiderer/U16066.webp",
+  "name_de": "Amy",
+  "name_en": "Amy",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u16066",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u16066"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U16012",
+  "structure": "SD",
+  "name": "Antilope",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u16012",
+  "image": "materiały/dekory/pfleiderer/U16012.webp",
+  "name_de": "Antilope",
+  "name_en": "Antelope",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u16012",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u16012"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U18074",
+  "structure": "MP / SD / VV",
+  "name": "Atlantic",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "lakierowane",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u18074",
+  "image": "materiały/dekory/pfleiderer/U18074.webp",
+  "name_de": "Atlantik",
+  "name_en": "Atlantic",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u18074",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u18074"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U19503",
+  "structure": "MP / SD / VV",
+  "name": "Avocado",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u19503",
+  "image": "materiały/dekory/pfleiderer/U19503.webp",
+  "name_de": "Avocado",
+  "name_en": "Avocado",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u19503",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u19503"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U12018",
+  "structure": "MP / SD / VV",
+  "name": "Bazalt Szary",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u12018",
+  "image": "materiały/dekory/pfleiderer/U12018.webp",
+  "name_de": "Basaltgrau",
+  "name_en": "Basalt Grey",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u12018",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u12018"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U16058",
+  "structure": "EM / MP / SD",
+  "name": "Be rooted!",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "kompakt",
+   "lakierowane",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u16058",
+  "image": "materiały/dekory/pfleiderer/U16058.webp",
+  "name_de": "Be rooted!",
+  "name_en": "Be rooted!",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u16058",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u16058"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U16007",
+  "structure": "MP / SD / VV",
+  "name": "Beż Jasny",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u16007",
+  "image": "materiały/dekory/pfleiderer/U16007.webp",
+  "name_de": "Came",
+  "name_en": "Light Beige",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u16007",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u16007"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U16003",
+  "structure": "MP / SD / VV",
+  "name": "Beż Piaskowy",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u16003",
+  "image": "materiały/dekory/pfleiderer/U16003.webp",
+  "name_de": "Sandbeige",
+  "name_en": "Sand Beige",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u16003",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u16003"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U11500",
+  "structure": "SD",
+  "name": "Białoszary",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u11500",
+  "image": "materiały/dekory/pfleiderer/U11500.webp",
+  "name_de": "Weißgrau",
+  "name_en": "Grey White",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u11500",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u11500"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "W10300",
+  "structure": "MP / SD / VV",
+  "name": "Biały",
+  "group": "kolory",
+  "products": [
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/w10300",
+  "image": "materiały/dekory/pfleiderer/W10300.webp",
+  "name_de": "Weiß",
+  "name_en": "White",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/w10300",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/w10300"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "W10140",
+  "structure": "MP / SD / VV",
+  "name": "Biały Frontowy",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/w10140",
+  "image": "materiały/dekory/pfleiderer/W10140.webp",
+  "name_de": "Frontweiß",
+  "name_en": "Frontal White",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/w10140",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/w10140"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U11506",
+  "structure": "MP / SD / VV",
+  "name": "Biały Ivory",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u11506",
+  "image": "materiały/dekory/pfleiderer/U11506.webp",
+  "name_de": "Elfenbeinweiß",
+  "name_en": "Ivory White",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u11506",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u11506"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U11525",
+  "structure": "SD",
+  "name": "Biały Office",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u11525",
+  "image": "materiały/dekory/pfleiderer/U11525.webp",
+  "name_de": "Office White",
+  "name_en": "Office White",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u11525",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u11525"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "W10227",
+  "structure": "SD",
+  "name": "Biały Satynowy",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/w10227",
+  "image": "materiały/dekory/pfleiderer/W10227.webp",
+  "name_de": "Seidenweiß",
+  "name_en": "Silk White",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/w10227",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/w10227"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U11036",
+  "structure": "SD",
+  "name": "Biel Alpejska",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u11036",
+  "image": "materiały/dekory/pfleiderer/U11036.webp",
+  "name_de": "Alpinweiß",
+  "name_en": "Alpine White",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u11036",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u11036"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U11027",
+  "structure": "MP / SD / VV",
+  "name": "Biel Arktyczna",
+  "group": "kolory",
+  "products": [
+   "blaty",
+   "laminaty",
+   "lakierowane",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u11027",
+  "image": "materiały/dekory/pfleiderer/U11027.webp",
+  "name_de": "Icy White",
+  "name_en": "Icy White",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u11027",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u11027"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "W10410",
+  "structure": "EM / MP / SD",
+  "name": "Biel Kryjąca",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "kompakt",
+   "lakierowane",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/w10410",
+  "image": "materiały/dekory/pfleiderer/W10410.webp",
+  "name_de": "Weiß deckend",
+  "name_en": "Opaque White",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/w10410",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/w10410"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U11026",
+  "structure": "MP / SD / SM",
+  "name": "Biel Krystaliczna",
+  "group": "kolory",
+  "products": [
+   "blaty",
+   "laminaty",
+   "lakierowane",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u11026",
+  "image": "materiały/dekory/pfleiderer/U11026.webp",
+  "name_de": "Kristallweiß",
+  "name_en": "Crystal White",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u11026",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u11026"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U11209",
+  "structure": "MP / SD / VV",
+  "name": "Biel Szlachetna",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u11209",
+  "image": "materiały/dekory/pfleiderer/U11209.webp",
+  "name_de": "Edelweiß",
+  "name_en": "Royal White",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u11209",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u11209"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U19011",
+  "structure": "SD",
+  "name": "Blackgreen",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u19011",
+  "image": "materiały/dekory/pfleiderer/U19011.webp",
+  "name_de": "Schwarzgrün",
+  "name_en": "Black Green",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u19011",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u19011"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U15007",
+  "structure": "MP / SD / VV",
+  "name": "Blossom",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u15007",
+  "image": "materiały/dekory/pfleiderer/U15007.webp",
+  "name_de": "Blossom",
+  "name_en": "Blossom",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u15007",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u15007"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U18042",
+  "structure": "SD / XMSM / XPSM",
+  "name": "Blue Shadow",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "lakierowane"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u18042",
+  "image": "materiały/dekory/pfleiderer/U18042.webp",
+  "name_de": "Blue Shadow",
+  "name_en": "Blue Shadow",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u18042",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u18042"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U17040",
+  "structure": "MP / SD / VV",
+  "name": "Blush",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u17040",
+  "image": "materiały/dekory/pfleiderer/U17040.webp",
+  "name_de": "Blush",
+  "name_en": "Blush",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u17040",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u17040"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U17031",
+  "structure": "SD",
+  "name": "Bordo",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u17031",
+  "image": "materiały/dekory/pfleiderer/U17031.webp",
+  "name_de": "Bordeaux",
+  "name_en": "Bordeaux",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u17031",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u17031"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U18502",
+  "structure": "MP / SD / VV",
+  "name": "Bristol",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u18502",
+  "image": "materiały/dekory/pfleiderer/U18502.webp",
+  "name_de": "Bristol",
+  "name_en": "Bristol",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u18502",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u18502"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U17010",
+  "structure": "MP / SD / VV",
+  "name": "Brąz Terra",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u17010",
+  "image": "materiały/dekory/pfleiderer/U17010.webp",
+  "name_de": "Terrabraun",
+  "name_en": "Terra Brown",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u17010",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u17010"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U17054",
+  "structure": "SD",
+  "name": "Burgund",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u17054",
+  "image": "materiały/dekory/pfleiderer/U17054.webp",
+  "name_de": "Burgund",
+  "name_en": "Burgundy",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u17054",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u17054"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U18004",
+  "structure": "EM / SD / XMSM",
+  "name": "Błękit Ciemny",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "kompakt",
+   "lakierowane"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u18004",
+  "image": "materiały/dekory/pfleiderer/U18004.webp",
+  "name_de": "Dunkelblau",
+  "name_en": "Dark Blue",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u18004",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u18004"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U18003",
+  "structure": "MP / SD / VV",
+  "name": "Błękit Krystaliczny",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u18003",
+  "image": "materiały/dekory/pfleiderer/U18003.webp",
+  "name_de": "Kristallblau",
+  "name_en": "Crystal Blue",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u18003",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u18003"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U18059",
+  "structure": "MP / SD / VV",
+  "name": "Błękit Królewski",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u18059",
+  "image": "materiały/dekory/pfleiderer/U18059.webp",
+  "name_de": "Enzianblau",
+  "name_en": "Gentian Blue",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u18059",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u18059"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U12043",
+  "structure": "SD",
+  "name": "Błękit lodowca",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u12043",
+  "image": "materiały/dekory/pfleiderer/U12043.webp",
+  "name_de": "Gletscherblau",
+  "name_en": "Glacier Blue",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u12043",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u12043"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U18001",
+  "structure": "SD",
+  "name": "Błękitny",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u18001",
+  "image": "materiały/dekory/pfleiderer/U18001.webp",
+  "name_de": "Skyblau",
+  "name_en": "Sky Blue",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u18001",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u18001"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U18068",
+  "structure": "SD",
+  "name": "Błękitny",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u18068",
+  "image": "materiały/dekory/pfleiderer/U18068.webp",
+  "name_de": "Himmelblau",
+  "name_en": "Heaven Blue",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u18068",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u18068"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U19003",
+  "structure": "MP / SD / VV",
+  "name": "Cadiz",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u19003",
+  "image": "materiały/dekory/pfleiderer/U19003.webp",
+  "name_de": "Cadiz",
+  "name_en": "Cadiz",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u19003",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u19003"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U19500",
+  "structure": "SD",
+  "name": "Carambola",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u19500",
+  "image": "materiały/dekory/pfleiderer/U19500.webp",
+  "name_de": "Carambola",
+  "name_en": "Carambola",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u19500",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u19500"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U15008",
+  "structure": "SD",
+  "name": "Caramel",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u15008",
+  "image": "materiały/dekory/pfleiderer/U15008.webp",
+  "name_de": "Caramel",
+  "name_en": "Caramel",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u15008",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u15008"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U12168",
+  "structure": "MP / SD / VV",
+  "name": "Cashmere",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "lakierowane",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u12168",
+  "image": "materiały/dekory/pfleiderer/U12168.webp",
+  "name_de": "Kaschmirgrau",
+  "name_en": "Cashmere",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u12168",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u12168"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U19508",
+  "structure": "MP / SD / VV",
+  "name": "Chartreuse",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u19508",
+  "image": "materiały/dekory/pfleiderer/U19508.webp",
+  "name_de": "Chartreuse",
+  "name_en": "Chartreuse",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u19508",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u19508"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U15331",
+  "structure": "SD",
+  "name": "Chłodny beż",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u15331",
+  "image": "materiały/dekory/pfleiderer/U15331.webp",
+  "name_de": "Beigegrau",
+  "name_en": "Beige Grey",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u15331",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u15331"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U18010",
+  "structure": "MP / SD / VV",
+  "name": "Cirrus",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u18010",
+  "image": "materiały/dekory/pfleiderer/U18010.webp",
+  "name_de": "Cirrus",
+  "name_en": "Cirrus",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u18010",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u18010"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U19505",
+  "structure": "SD",
+  "name": "Citron",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u19505",
+  "image": "materiały/dekory/pfleiderer/U19505.webp",
+  "name_de": "Citron",
+  "name_en": "Citron",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u19505",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u19505"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U16002",
+  "structure": "MP / SD / VV",
+  "name": "Congo",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u16002",
+  "image": "materiały/dekory/pfleiderer/U16002.webp",
+  "name_de": "Congo",
+  "name_en": "Congo",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u16002",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u16002"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U15193",
+  "structure": "SD",
+  "name": "Cuando",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u15193",
+  "image": "materiały/dekory/pfleiderer/U15193.webp",
+  "name_de": "Cuando",
+  "name_en": "Cuando",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u15193",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u15193"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U16179",
+  "structure": "SD",
+  "name": "Cuba Libre",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u16179",
+  "image": "materiały/dekory/pfleiderer/U16179.webp",
+  "name_de": "Cuba Libre",
+  "name_en": "Cuba Libre",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u16179",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u16179"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U19504",
+  "structure": "MP / SD / VV",
+  "name": "Cukinia",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u19504",
+  "image": "materiały/dekory/pfleiderer/U19504.webp",
+  "name_de": "Zucchini",
+  "name_en": "Zucchini",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u19504",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u19504"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U15190",
+  "structure": "MP / SD / VV",
+  "name": "Cuvo",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u15190",
+  "image": "materiały/dekory/pfleiderer/U15190.webp",
+  "name_de": "Cuvo",
+  "name_en": "Cuvo",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u15190",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u15190"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U12007",
+  "structure": "SD",
+  "name": "Czarny Grafit",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u12007",
+  "image": "materiały/dekory/pfleiderer/U12007.webp",
+  "name_de": "Graphitschwarz",
+  "name_en": "Graphite Black",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u12007",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u12007"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U12233",
+  "structure": "MP / SD / VV",
+  "name": "Czarny Metaliczny",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "lakierowane",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u12233",
+  "image": "materiały/dekory/pfleiderer/U12233.webp",
+  "name_de": "Metallschwarz",
+  "name_en": "Metallic Black",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u12233",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u12233"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U17008",
+  "structure": "MP / SD / VV",
+  "name": "Czerwień Rubinowa",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u17008",
+  "image": "materiały/dekory/pfleiderer/U17008.webp",
+  "name_de": "Rubinrot",
+  "name_en": "Ruby Red",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u17008",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u17008"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U16051",
+  "structure": "MP / SD / VV",
+  "name": "Czerwień Siena",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u16051",
+  "image": "materiały/dekory/pfleiderer/U16051.webp",
+  "name_de": "Sienarot",
+  "name_en": "Siena Red",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u16051",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u16051"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U17271",
+  "structure": "SD",
+  "name": "Czerwień Tlenkowa",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u17271",
+  "image": "materiały/dekory/pfleiderer/U17271.webp",
+  "name_de": "Oxidrot",
+  "name_en": "Oxide Red",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u17271",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u17271"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U18028",
+  "structure": "SD",
+  "name": "Czerń Błękitna",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u18028",
+  "image": "materiały/dekory/pfleiderer/U18028.webp",
+  "name_de": "Schwarzblau",
+  "name_en": "Black Blue",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u18028",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u18028"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U12000",
+  "structure": "DU / EM / FL",
+  "name": "Czerń Wulkaniczna",
+  "group": "kolory",
+  "products": [
+   "blaty",
+   "laminaty",
+   "kompakt",
+   "lakierowane",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u12000",
+  "image": "materiały/dekory/pfleiderer/U12000.webp",
+  "name_de": "Vulkanschwarz",
+  "name_en": "Volcanic Black",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u12000",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u12000"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U15009",
+  "structure": "MP / SD / VV",
+  "name": "Desert",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u15009",
+  "image": "materiały/dekory/pfleiderer/U15009.webp",
+  "name_de": "Desert",
+  "name_en": "Desert",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u15009",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u15009"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U15010",
+  "structure": "MP / SD / VV",
+  "name": "Dijon",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u15010",
+  "image": "materiały/dekory/pfleiderer/U15010.webp",
+  "name_de": "Dijon",
+  "name_en": "Dijon",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u15010",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u15010"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U18501",
+  "structure": "MP / SD / VV",
+  "name": "Fjord",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "lakierowane",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u18501",
+  "image": "materiały/dekory/pfleiderer/U18501.webp",
+  "name_de": "Fjord",
+  "name_en": "Fjord",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u18501",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u18501"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U17500",
+  "structure": "MP / SD / VV",
+  "name": "Granat Królewski",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u17500",
+  "image": "materiały/dekory/pfleiderer/U17500.webp",
+  "name_de": "Royalblau",
+  "name_en": "Royal Blue",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u17500",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u17500"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U18006",
+  "structure": "MP / SD / VV",
+  "name": "Granat Skagerrak",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "lakierowane",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u18006",
+  "image": "materiały/dekory/pfleiderer/U18006.webp",
+  "name_de": "Skagerrak",
+  "name_en": "Skagerrak",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u18006",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u18006"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U19501",
+  "structure": "SD",
+  "name": "Granny Smith",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u19501",
+  "image": "materiały/dekory/pfleiderer/U19501.webp",
+  "name_de": "Granny Smith",
+  "name_en": "Granny Smith",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u19501",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u19501"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U12082",
+  "structure": "SD",
+  "name": "Greyhound",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u12082",
+  "image": "materiały/dekory/pfleiderer/U12082.webp",
+  "name_de": "Greyhound",
+  "name_en": "Greyhound",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u12082",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u12082"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U16068",
+  "structure": "SD / XMSM / XPSM",
+  "name": "Hazel",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "lakierowane"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u16068",
+  "image": "materiały/dekory/pfleiderer/U16068.webp",
+  "name_de": "Hazel",
+  "name_en": "Hazel",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u16068",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u16068"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U19027",
+  "structure": "MP / SD / VV",
+  "name": "Herb",
+  "group": "kolory",
+  "products": [
+   "blaty",
+   "laminaty",
+   "lakierowane",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u19027",
+  "image": "materiały/dekory/pfleiderer/U19027.webp",
+  "name_de": "Herb",
+  "name_en": "Herb",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u19027",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u19027"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U17014",
+  "structure": "MP / SD / VV",
+  "name": "Hortensja",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u17014",
+  "image": "materiały/dekory/pfleiderer/U17014.webp",
+  "name_de": "Hortensie",
+  "name_en": "Hydrangea",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u17014",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u17014"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U18029",
+  "structure": "MP / SD / VV",
+  "name": "Horyzont",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u18029",
+  "image": "materiały/dekory/pfleiderer/U18029.webp",
+  "name_de": "Horizont",
+  "name_en": "Horizon",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u18029",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u18029"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U15110",
+  "structure": "SD",
+  "name": "Iguana",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u15110",
+  "image": "materiały/dekory/pfleiderer/U15110.webp",
+  "name_de": "Iguana",
+  "name_en": "Iguana",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u15110",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u15110"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U16067",
+  "structure": "SD",
+  "name": "Inka",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u16067",
+  "image": "materiały/dekory/pfleiderer/U16067.webp",
+  "name_de": "Inka",
+  "name_en": "Inca",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u16067",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u16067"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "W10100",
+  "structure": "MP / SD / VV",
+  "name": "Interior White",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/w10100",
+  "image": "materiały/dekory/pfleiderer/W10100.webp",
+  "name_de": "Interior White",
+  "name_en": "Interior White",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/w10100",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/w10100"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U19005",
+  "structure": "SD",
+  "name": "Jadeit",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u19005",
+  "image": "materiały/dekory/pfleiderer/U19005.webp",
+  "name_de": "Jade",
+  "name_en": "Jade",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u19005",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u19005"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U12187",
+  "structure": "SD",
+  "name": "Jasnoszary",
+  "group": "kolory",
+  "products": [
+   "blaty",
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u12187",
+  "image": "materiały/dekory/pfleiderer/U12187.webp",
+  "name_de": "Lichtgrau",
+  "name_en": "Light Grey",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u12187",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u12187"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U12188",
+  "structure": "EM / MP / SD",
+  "name": "Jasnoszary",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "kompakt",
+   "lakierowane",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u12188",
+  "image": "materiały/dekory/pfleiderer/U12188.webp",
+  "name_de": "Lichtgrau",
+  "name_en": "Light Grey",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u12188",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u12188"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U18008",
+  "structure": "MP / SD / VV",
+  "name": "Java",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u18008",
+  "image": "materiały/dekory/pfleiderer/U18008.webp",
+  "name_de": "Java",
+  "name_en": "Java",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u18008",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u18008"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U17012",
+  "structure": "MP / SD / VV",
+  "name": "Kakao",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u17012",
+  "image": "materiały/dekory/pfleiderer/U17012.webp",
+  "name_de": "Coco",
+  "name_en": "Coco",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u17012",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u17012"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U17005",
+  "structure": "MP / SD / VV",
+  "name": "Karminowy",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u17005",
+  "image": "materiały/dekory/pfleiderer/U17005.webp",
+  "name_de": "Karminrot",
+  "name_en": "Carmine Red",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u17005",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u17005"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U11523",
+  "structure": "SD",
+  "name": "Kość Słoniowa",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u11523",
+  "image": "materiały/dekory/pfleiderer/U11523.webp",
+  "name_de": "Elfenbein",
+  "name_en": "Ivory",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u11523",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u11523"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U11102",
+  "structure": "CM / EM / HG",
+  "name": "Kreda",
+  "group": "kolory",
+  "products": [
+   "blaty",
+   "laminaty",
+   "kompakt",
+   "lakierowane",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u11102",
+  "image": "materiały/dekory/pfleiderer/U11102.webp",
+  "name_de": "Kreide",
+  "name_en": "Chalk",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u11102",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u11102"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U19008",
+  "structure": "MP / SD / VV",
+  "name": "Labrador",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "lakierowane",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u19008",
+  "image": "materiały/dekory/pfleiderer/U19008.webp",
+  "name_de": "Labrador",
+  "name_en": "Labrador",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u19008",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u19008"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U18505",
+  "structure": "MP / SD / VV",
+  "name": "Laguna",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u18505",
+  "image": "materiały/dekory/pfleiderer/U18505.webp",
+  "name_de": "Lagune",
+  "name_en": "Lagoon",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u18505",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u18505"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U12211",
+  "structure": "MP / SD / VV",
+  "name": "Lava",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u12211",
+  "image": "materiały/dekory/pfleiderer/U12211.webp",
+  "name_de": "Lava",
+  "name_en": "Lava",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u12211",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u12211"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U19506",
+  "structure": "MP / SD / VV",
+  "name": "Lilia",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u19506",
+  "image": "materiały/dekory/pfleiderer/U19506.webp",
+  "name_de": "Lilie",
+  "name_en": "Lily",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u19506",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u19506"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U19502",
+  "structure": "SD",
+  "name": "Limonka",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u19502",
+  "image": "materiały/dekory/pfleiderer/U19502.webp",
+  "name_de": "Limette",
+  "name_en": "Lime",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u19502",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u19502"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U17035",
+  "structure": "MP / SD / VV",
+  "name": "Lotus",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u17035",
+  "image": "materiały/dekory/pfleiderer/U17035.webp",
+  "name_de": "Lotus",
+  "name_en": "Lotus",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u17035",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u17035"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U11509",
+  "structure": "MP / SD / VV",
+  "name": "Magnolia",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u11509",
+  "image": "materiały/dekory/pfleiderer/U11509.webp",
+  "name_de": "Magnolia",
+  "name_en": "Magnolia",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u11509",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u11509"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U17509",
+  "structure": "SD",
+  "name": "Malwa",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u17509",
+  "image": "materiały/dekory/pfleiderer/U17509.webp",
+  "name_de": "Malve",
+  "name_en": "Hollyhock",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u17509",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u17509"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U15246",
+  "structure": "MP / SD / VV",
+  "name": "Mango",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u15246",
+  "image": "materiały/dekory/pfleiderer/U15246.webp",
+  "name_de": "Mango",
+  "name_en": "Mango",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u15246",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u15246"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U18031",
+  "structure": "MP / SD / VV",
+  "name": "Mewa",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u18031",
+  "image": "materiały/dekory/pfleiderer/U18031.webp",
+  "name_de": "Möwe",
+  "name_en": "Gull",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u18031",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u18031"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U17013",
+  "structure": "MP / SD / VV",
+  "name": "Mimosa",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u17013",
+  "image": "materiały/dekory/pfleiderer/U17013.webp",
+  "name_de": "Mimose",
+  "name_en": "Mimosa",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u17013",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u17013"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U19006",
+  "structure": "SD",
+  "name": "Mięta",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u19006",
+  "image": "materiały/dekory/pfleiderer/U19006.webp",
+  "name_de": "Mint",
+  "name_en": "Mint",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u19006",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u19006"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U19015",
+  "structure": "MP / SD / VV",
+  "name": "Mięta zielona",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u19015",
+  "image": "materiały/dekory/pfleiderer/U19015.webp",
+  "name_de": "Spearmint",
+  "name_en": "Spearmint",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u19015",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u19015"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U11552",
+  "structure": "SD",
+  "name": "Moongrey",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u11552",
+  "image": "materiały/dekory/pfleiderer/U11552.webp",
+  "name_de": "Moongrey",
+  "name_en": "Moon Grey",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u11552",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u11552"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U12074",
+  "structure": "MP / SD / VI",
+  "name": "Mud",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u12074",
+  "image": "materiały/dekory/pfleiderer/U12074.webp",
+  "name_de": "Mud",
+  "name_en": "Mud",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u12074",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u12074"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U18067",
+  "structure": "MP / SD / VV",
+  "name": "Niebieski Pastelowy",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u18067",
+  "image": "materiały/dekory/pfleiderer/U18067.webp",
+  "name_de": "Pastellblau",
+  "name_en": "Pastel Blue",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u18067",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u18067"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U18002",
+  "structure": "MP / SD / VV",
+  "name": "Niebieski Wodny",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u18002",
+  "image": "materiały/dekory/pfleiderer/U18002.webp",
+  "name_de": "Wasserblau",
+  "name_en": "Water Blue",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u18002",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u18002"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U18576",
+  "structure": "SD",
+  "name": "Ocean",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u18576",
+  "image": "materiały/dekory/pfleiderer/U18576.webp",
+  "name_de": "Ozean",
+  "name_en": "Ocean",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u18576",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u18576"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U19509",
+  "structure": "SD",
+  "name": "Oliwkowy",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u19509",
+  "image": "materiały/dekory/pfleiderer/U19509.webp",
+  "name_de": "Olive",
+  "name_en": "Olive",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u19509",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u19509"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U16010",
+  "structure": "MP / SD / VV",
+  "name": "Orange",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u16010",
+  "image": "materiały/dekory/pfleiderer/U16010.webp",
+  "name_de": "Orange",
+  "name_en": "Orange",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u16010",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u16010"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U17141",
+  "structure": "SD",
+  "name": "Orchidea",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u17141",
+  "image": "materiały/dekory/pfleiderer/U17141.webp",
+  "name_de": "Orchidea",
+  "name_en": "Orchidea",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u17141",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u17141"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U18079",
+  "structure": "SD",
+  "name": "Pacyfik",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u18079",
+  "image": "materiały/dekory/pfleiderer/U18079.webp",
+  "name_de": "Pacific",
+  "name_en": "Pacific",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u18079",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u18079"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U18011",
+  "structure": "SD",
+  "name": "Palander",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u18011",
+  "image": "materiały/dekory/pfleiderer/U18011.webp",
+  "name_de": "Palander",
+  "name_en": "Palander",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u18011",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u18011"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U18500",
+  "structure": "SD",
+  "name": "Patras",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u18500",
+  "image": "materiały/dekory/pfleiderer/U18500.webp",
+  "name_de": "Patras",
+  "name_en": "Patras",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u18500",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u18500"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U19522",
+  "structure": "SD",
+  "name": "Pine",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u19522",
+  "image": "materiały/dekory/pfleiderer/U19522.webp",
+  "name_de": "Pine",
+  "name_en": "Pine",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u19522",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u19522"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U18043",
+  "structure": "MP / SD / VV",
+  "name": "Poseidon",
+  "group": "kolory",
+  "products": [
+   "blaty",
+   "laminaty",
+   "lakierowane",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u18043",
+  "image": "materiały/dekory/pfleiderer/U18043.webp",
+  "name_de": "Poseidon",
+  "name_en": "Poseidon",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u18043",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u18043"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U11106",
+  "structure": "SD",
+  "name": "Powderwhite",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u11106",
+  "image": "materiały/dekory/pfleiderer/U11106.webp",
+  "name_de": "Powderwhite",
+  "name_en": "Powder White",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u11106",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u11106"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U16037",
+  "structure": "SD",
+  "name": "Puder",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u16037",
+  "image": "materiały/dekory/pfleiderer/U16037.webp",
+  "name_de": "Puder",
+  "name_en": "Powder",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u16037",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u16037"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U19028",
+  "structure": "SD",
+  "name": "Racing Green",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u19028",
+  "image": "materiały/dekory/pfleiderer/U19028.webp",
+  "name_de": "Racing Green",
+  "name_en": "Racing Green",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u19028",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u19028"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U17501",
+  "structure": "MP / SD / VV",
+  "name": "Rose",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u17501",
+  "image": "materiały/dekory/pfleiderer/U17501.webp",
+  "name_de": "Rose",
+  "name_en": "Rose",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u17501",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u17501"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U16166",
+  "structure": "MP / SD / VV",
+  "name": "Salsa",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u16166",
+  "image": "materiały/dekory/pfleiderer/U16166.webp",
+  "name_de": "Salsa",
+  "name_en": "Salsa",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u16166",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u16166"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U19004",
+  "structure": "MP / SD / VV",
+  "name": "Saragossa",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u19004",
+  "image": "materiały/dekory/pfleiderer/U19004.webp",
+  "name_de": "Saragosso",
+  "name_en": "Saragossa",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u19004",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u19004"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U12146",
+  "structure": "SD",
+  "name": "Shadow",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u12146",
+  "image": "materiały/dekory/pfleiderer/U12146.webp",
+  "name_de": "Shadow",
+  "name_en": "Shadow",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u12146",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u12146"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U18044",
+  "structure": "MP / SD / VV",
+  "name": "Smoke",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u18044",
+  "image": "materiały/dekory/pfleiderer/U18044.webp",
+  "name_de": "Smoke",
+  "name_en": "Smoke",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u18044",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u18044"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U18014",
+  "structure": "MP / SD / VV",
+  "name": "Stratus",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u18014",
+  "image": "materiały/dekory/pfleiderer/U18014.webp",
+  "name_de": "Stratus",
+  "name_en": "Stratus",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u18014",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u18014"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U16065",
+  "structure": "MP / SD / VV",
+  "name": "Swan",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u16065",
+  "image": "materiały/dekory/pfleiderer/U16065.webp",
+  "name_de": "Swan",
+  "name_en": "Swan",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u16065",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u16065"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U15133",
+  "structure": "MP / SD / VV",
+  "name": "Szarobeżowy",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u15133",
+  "image": "materiały/dekory/pfleiderer/U15133.webp",
+  "name_de": "Kieselgrau",
+  "name_en": "Stone Grey",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u15133",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u15133"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U12044",
+  "structure": "EM / MP / SD",
+  "name": "Szarość delfina",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "kompakt",
+   "lakierowane",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u12044",
+  "image": "materiały/dekory/pfleiderer/U12044.webp",
+  "name_de": "Delphingrau",
+  "name_en": "Dolphin Grey",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u12044",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u12044"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U12215",
+  "structure": "EM / SD",
+  "name": "Szary Antracyt",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "kompakt",
+   "lakierowane"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u12215",
+  "image": "materiały/dekory/pfleiderer/U12215.webp",
+  "name_de": "Anthrazit",
+  "name_en": "Anthracite",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u12215",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u12215"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U12090",
+  "structure": "SD",
+  "name": "Szary Bora",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u12090",
+  "image": "materiały/dekory/pfleiderer/U12090.webp",
+  "name_de": "Bora grau",
+  "name_en": "Bora Grey",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u12090",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u12090"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U12257",
+  "structure": "MP / SD / VV",
+  "name": "Szary Grafit",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "lakierowane",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u12257",
+  "image": "materiały/dekory/pfleiderer/U12257.webp",
+  "name_de": "Graphitgrau",
+  "name_en": "Graphite",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u12257",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u12257"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U12204",
+  "structure": "MP / SD / VV",
+  "name": "Szary Manhattan",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u12204",
+  "image": "materiały/dekory/pfleiderer/U12204.webp",
+  "name_de": "Manhattan",
+  "name_en": "Manhattan",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u12204",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u12204"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U12109",
+  "structure": "SD",
+  "name": "Szary Montana",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u12109",
+  "image": "materiały/dekory/pfleiderer/U12109.webp",
+  "name_de": "Montanagrau",
+  "name_en": "Montana Grey",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u12109",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u12109"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U16001",
+  "structure": "SD / XMSM / XPSM",
+  "name": "Szary Piaskowy",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "lakierowane"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u16001",
+  "image": "materiały/dekory/pfleiderer/U16001.webp",
+  "name_de": "Sandgreige",
+  "name_en": "Sand Greige",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u16001",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u16001"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U12986",
+  "structure": "SD / XMSM / XPSM",
+  "name": "Szary Piaskowy",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "lakierowane"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u12986",
+  "image": "materiały/dekory/pfleiderer/U12986.webp",
+  "name_de": "Grau",
+  "name_en": "Grey",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u12986",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u12986"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U12115",
+  "structure": "EM / MP / SD",
+  "name": "Szary Platynowy",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "kompakt",
+   "lakierowane",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u12115",
+  "image": "materiały/dekory/pfleiderer/U12115.webp",
+  "name_de": "Platingrau",
+  "name_en": "Platinum Grey",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u12115",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u12115"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U12091",
+  "structure": "SD",
+  "name": "Szary Sharky",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u12091",
+  "image": "materiały/dekory/pfleiderer/U12091.webp",
+  "name_de": "Sharky grau",
+  "name_en": "Sharky Grey",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u12091",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u12091"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U12231",
+  "structure": "SD",
+  "name": "Szary Skalny",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u12231",
+  "image": "materiały/dekory/pfleiderer/U12231.webp",
+  "name_de": "Schiefergrau",
+  "name_en": "Slate Grey",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u12231",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u12231"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U12009",
+  "structure": "MP / SD / VV",
+  "name": "Szary Srebrny",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u12009",
+  "image": "materiały/dekory/pfleiderer/U12009.webp",
+  "name_de": "Silbergrau",
+  "name_en": "Silver Grey",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u12009",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u12009"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U12092",
+  "structure": "MP / SD / VV",
+  "name": "Szary Zonda",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u12092",
+  "image": "materiały/dekory/pfleiderer/U12092.webp",
+  "name_de": "Zonda grau",
+  "name_en": "Zonda Grey",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u12092",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u12092"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U12290",
+  "structure": "MP / SD / VV",
+  "name": "Szary antracyt",
+  "group": "kolory",
+  "products": [
+   "blaty",
+   "laminaty",
+   "lakierowane",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u12290",
+  "image": "materiały/dekory/pfleiderer/U12290.webp",
+  "name_de": "Anthrazitgrau",
+  "name_en": "Anthracite Grey",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u12290",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u12290"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U12010",
+  "structure": "SD",
+  "name": "Szary platynowy",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u12010",
+  "image": "materiały/dekory/pfleiderer/U12010.webp",
+  "name_de": "Platinum grau",
+  "name_en": "Platinum Grey",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u12010",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u12010"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U19014",
+  "structure": "MP / SD / VV",
+  "name": "Szałwia",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u19014",
+  "image": "materiały/dekory/pfleiderer/U19014.webp",
+  "name_de": "Salbei",
+  "name_en": "Sage",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u19014",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u19014"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U19515",
+  "structure": "MP / SD / VV",
+  "name": "Tajga",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u19515",
+  "image": "materiały/dekory/pfleiderer/U19515.webp",
+  "name_de": "Taiga",
+  "name_en": "Taiga",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u19515",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u19515"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U12080",
+  "structure": "MP / SD / VV",
+  "name": "Thunder",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u12080",
+  "image": "materiały/dekory/pfleiderer/U12080.webp",
+  "name_de": "Thunder",
+  "name_en": "Thunder",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u12080",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u12080"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U15011",
+  "structure": "SD",
+  "name": "Torrone",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u15011",
+  "image": "materiały/dekory/pfleiderer/U15011.webp",
+  "name_de": "Torrone",
+  "name_en": "Torrone",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u15011",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u15011"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U18503",
+  "structure": "MP / SD / VV",
+  "name": "Trinity",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u18503",
+  "image": "materiały/dekory/pfleiderer/U18503.webp",
+  "name_de": "Trinity",
+  "name_en": "Trinity",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u18503",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u18503"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U16000",
+  "structure": "SD",
+  "name": "Trufel",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u16000",
+  "image": "materiały/dekory/pfleiderer/U16000.webp",
+  "name_de": "Trüffelgrau",
+  "name_en": "Truffle Grey",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u16000",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u16000"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U12131",
+  "structure": "MP / SD / VV",
+  "name": "Tytanowy szary",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u12131",
+  "image": "materiały/dekory/pfleiderer/U12131.webp",
+  "name_de": "Titangrau",
+  "name_en": "Titanium Grey",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u12131",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u12131"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U12081",
+  "structure": "SD",
+  "name": "Whisper",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u12081",
+  "image": "materiały/dekory/pfleiderer/U12081.webp",
+  "name_de": "Whisper",
+  "name_en": "Whisper",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u12081",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u12081"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U12011",
+  "structure": "SD / SM / XMSM",
+  "name": "Wulkaniczny",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u12011",
+  "image": "materiały/dekory/pfleiderer/U12011.webp",
+  "name_de": "Vulkanit",
+  "name_en": "Vulcano",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u12011",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u12011"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U19024",
+  "structure": "MP / SD / VV",
+  "name": "Zieleń trzcinowa",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "lakierowane",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u19024",
+  "image": "materiały/dekory/pfleiderer/U19024.webp",
+  "name_de": "Schilfgrün",
+  "name_en": "Reed Green",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u19024",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u19024"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U16009",
+  "structure": "SD",
+  "name": "Złota Pomarańcza",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u16009",
+  "image": "materiały/dekory/pfleiderer/U16009.webp",
+  "name_de": "Apfelsine",
+  "name_en": "Golden Orange",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u16009",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u16009"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U17505",
+  "structure": "MP / SD / VV",
+  "name": "Śliwka",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u17505",
+  "image": "materiały/dekory/pfleiderer/U17505.webp",
+  "name_de": "Pflaume",
+  "name_en": "Plum",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u17505",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u17505"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U17019",
+  "structure": "MP / SD / VV",
+  "name": "Żurawina",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u17019",
+  "image": "materiały/dekory/pfleiderer/U17019.webp",
+  "name_de": "Cranberry",
+  "name_en": "Cranberry",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u17019",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u17019"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U15579",
+  "structure": "MP / SD / VV",
+  "name": "Żółtko",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u15579",
+  "image": "materiały/dekory/pfleiderer/U15579.webp",
+  "name_de": "Dottergelb",
+  "name_en": "Egg Yolk Yellow",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u15579",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u15579"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U15115",
+  "structure": "SD",
+  "name": "Żółty Miodowy",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u15115",
+  "image": "materiały/dekory/pfleiderer/U15115.webp",
+  "name_de": "Ginstergelb",
+  "name_en": "Gorse Yellow",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u15115",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u15115"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U15559",
+  "structure": "SD",
+  "name": "Żółty Pastelowy",
+  "group": "kolory",
+  "products": [
+   "laminaty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u15559",
+  "image": "materiały/dekory/pfleiderer/U15559.webp",
+  "name_de": "Pastellgelb",
+  "name_en": "Pastel Yellow",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u15559",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u15559"
+ },
+ {
+  "producer": "Pfleiderer",
+  "code": "U15194",
+  "structure": "MP / SD / VV",
+  "name": "Żółć Cynkowa",
+  "group": "kolory",
+  "products": [
+   "laminaty",
+   "plyty"
+  ],
+  "tags": [],
+  "url": "https://www.pfleiderer.com/pl-pl/produkty/dekory/szczegoly/u15194",
+  "image": "materiały/dekory/pfleiderer/U15194.webp",
+  "name_de": "Zinkgelb",
+  "name_en": "Zinc Yellow",
+  "url_de": "https://www.pfleiderer.com/dach-de/produkte/dekore/detail/u15194",
+  "url_en": "https://www.pfleiderer.com/global-en/products/decors/detail/u15194"
+ }
+]
